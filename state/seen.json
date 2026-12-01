@@ -3,102 +3,102 @@
   "Agilent Technologies": {
    "reason": "https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-30T02:56:36.186497+00:00",
-   "streak": 4
+   "streak": 5
   },
   "Amgen": {
    "reason": "https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "AstraZeneca": {
    "reason": "https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Biogen": {
    "reason": "https://biibhr.wd3.myworkdayjobs.com/wday/cxs/biibhr/external/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Bristol Myers Squibb": {
    "reason": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "GSK": {
    "reason": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Genentech": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/ROG-A2O-GENE/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Gilead Sciences": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Illumina": {
    "reason": "https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Kite Pharma": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/kitepharmacareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Labcorp": {
    "reason": "https://careers.labcorp.com/widgets failed after 3 attempts: HTTP 404",
    "since": "2026-11-12T17:33:04.510498+00:00",
-   "streak": 76
+   "streak": 77
   },
   "Moderna": {
    "reason": "https://modernatx.wd1.myworkdayjobs.com/wday/cxs/modernatx/M_tx/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Neurocrine Biosciences": {
    "reason": "https://neurocrine.wd5.myworkdayjobs.com/wday/cxs/neurocrine/NeurocrineCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Novartis": {
    "reason": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Pfizer": {
    "reason": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Regeneron": {
    "reason": "https://regeneron.wd1.myworkdayjobs.com/wday/cxs/regeneron/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Roche": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Sanofi": {
    "reason": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Tempus AI": {
    "reason": "https://tempus.wd5.myworkdayjobs.com/wday/cxs/tempus/Tempus_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-28T17:29:43.017235+00:00",
-   "streak": 10
+   "streak": 11
   },
   "Vertex Pharmaceuticals": {
    "reason": "https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/Vertex_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-30T02:56:36.186497+00:00",
-   "streak": 4
+   "streak": 5
   }
  },
  "failures": {
@@ -4628,6 +4628,14 @@
    "title": "2027 Future Talent Program - Device Development & Technology - Device Technical Operations - Co-op",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---North-Carolina---Wilson/XMLNAME-2027-Future-Talent-Program---Device-Development---Technology---Device-Technical-Operations---Co-op_R422540/apply"
   },
+  "41488c72fb46a2b92b019295b8354958511b3ec0": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-01T17:20:47.833976+00:00",
+   "location": "North Chicago, IL",
+   "match": "early-stage",
+   "title": "Manager, Strategic Initiatives",
+   "url": "https://careers.abbvie.com/en/job/manager-strategic-initiatives-in-north-chicago-il-jid-36460"
+  },
   "415be038b64e2148322db7a35b8a460f731faea4": {
    "company": "Johnson & Johnson",
    "first_seen": "2026-10-26T23:49:57.714379+00:00",
@@ -5311,6 +5319,14 @@
    "match": "program",
    "title": "General Management Summer Associate",
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Waltham-Massachusetts-USA/General-Management-Summer-Associate_R-01361589/apply"
+  },
+  "4a37ccfa5cc4aadaf0d5d31e093b75bde5229676": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-01T17:20:47.833976+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 AIMS BioARD Intern",
+   "url": "https://careers.abbvie.com/en/job/2027-aims-bioard-intern-in-north-chicago-il-jid-36470"
   },
   "4a494ec18583d5cf9ea2e36fafff19a654007ed3": {
    "company": "Vertex Pharmaceuticals",
@@ -11810,6 +11826,14 @@
    "location": "Cincinnati, Ohio, United States",
    "skipped": "undergrad-only",
    "title": "Quality Assurance (QA) Intern - Fall 2026"
+  },
+  "aa49464b0a499c970b6a4e8790658bb38aa82800": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-01T17:20:47.833976+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern",
+   "url": "https://careers.abbvie.com/en/job/2027-biocmc-chemistry-manufacturing-and-control-developability-intern-in-north-chicago-il-jid-36462"
   },
   "aa498e342b10e611892848c34c1272a046c1a5ef": {
    "company": "GSK",

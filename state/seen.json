@@ -3,97 +3,102 @@
   "Agilent Technologies": {
    "reason": "https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-30T02:56:36.186497+00:00",
-   "streak": 22
+   "streak": 23
   },
   "Amgen": {
    "reason": "https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 77
+   "streak": 78
   },
   "AstraZeneca": {
    "reason": "https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 77
+   "streak": 78
   },
   "Biogen": {
    "reason": "https://biibhr.wd3.myworkdayjobs.com/wday/cxs/biibhr/external/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 77
+   "streak": 78
   },
   "Bristol Myers Squibb": {
    "reason": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 1
+   "streak": 2
   },
   "GSK": {
    "reason": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 77
+   "streak": 78
   },
   "Genentech": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/ROG-A2O-GENE/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 77
+   "streak": 78
   },
   "Gilead Sciences": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 77
+   "streak": 78
   },
   "Illumina": {
    "reason": "https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 77
+   "streak": 78
   },
   "Kite Pharma": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/kitepharmacareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 77
+   "streak": 78
   },
   "Labcorp": {
    "reason": "https://careers.labcorp.com/widgets failed after 3 attempts: HTTP 404",
    "since": "2026-11-12T17:33:04.510498+00:00",
-   "streak": 94
+   "streak": 95
   },
   "Moderna": {
    "reason": "https://modernatx.wd1.myworkdayjobs.com/wday/cxs/modernatx/M_tx/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 77
+   "streak": 78
   },
   "Neurocrine Biosciences": {
    "reason": "https://neurocrine.wd5.myworkdayjobs.com/wday/cxs/neurocrine/NeurocrineCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 77
+   "streak": 78
   },
   "Novartis": {
    "reason": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 77
+   "streak": 78
   },
   "Pfizer": {
    "reason": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 1
+   "streak": 2
   },
   "Regeneron": {
    "reason": "https://regeneron.wd1.myworkdayjobs.com/wday/cxs/regeneron/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 77
+   "streak": 78
   },
   "Roche": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 77
+   "streak": 78
   },
   "Sanofi": {
    "reason": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 77
+   "streak": 78
   },
   "Tempus AI": {
    "reason": "https://tempus.wd5.myworkdayjobs.com/wday/cxs/tempus/Tempus_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-28T17:29:43.017235+00:00",
-   "streak": 28
+   "streak": 29
+  },
+  "Vertex Pharmaceuticals": {
+   "reason": "https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/Vertex_Careers/jobs failed after 3 attempts: HTTP 429",
+   "since": "2026-12-08T00:28:55.328235+00:00",
+   "streak": 1
   }
  },
  "failures": {
@@ -1161,6 +1166,14 @@
    "title": "Portfolio Strategy Associate VIE Contract",
    "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Morristown-NJ/Portfolio-Strategy-Associate-VIE-Contract_R2864886"
   },
+  "10800b8017b21ba5ca9b8c9b7d65284cfc318921": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-08T00:28:55.328235+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 Investigative Toxicology Complex In Vitro Models Intern (PhD)",
+   "url": "https://careers.abbvie.com/en/job/2027-investigative-toxicology-complex-in-vitro-models-intern-phd-in-north-chicago-il-jid-36754"
+  },
   "109941ac381b744794313e49224e34d623bafa57": {
    "company": "Johnson & Johnson",
    "first_seen": "2026-11-24T21:08:51.709903+00:00",
@@ -2108,6 +2121,14 @@
    "match": "early-stage",
    "title": "Associate Supply Chain Planner",
    "url": "https://www.novonordisk.com/careers/find-a-job/job-ad.html?id=347229.en_US"
+  },
+  "1e0612760607e90e7e41a2f6d4d8f1ee47e3ed91": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-08T00:28:55.328235+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 Drug Product Design and Development Intern (PhD)",
+   "url": "https://careers.abbvie.com/en/job/2027-drug-product-design-and-development-intern-phd-in-north-chicago-il-jid-36742"
   },
   "1e2765505998fdc2018fb157eddc2c2c4167cb2b": {
    "company": "Bristol Myers Squibb",
@@ -4789,6 +4810,14 @@
    "title": "\u3010AstraZeneca\u3011\u3010R&I\u3011Associate Brand Manager Saphnelo",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/Japan---Tokyo/XMLNAME--AstraZeneca--R-I-Associate-Brand-Manager-Saphnelo_R-258696-5"
   },
+  "4233efd25b9aec4855d366d28e9016a86f85e23a": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-08T00:28:55.328235+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 Safety Pharmacology Neurobehavioral Intern (Masters)",
+   "url": "https://careers.abbvie.com/en/job/2027-safety-pharmacology-neurobehavioral-intern-masters-in-north-chicago-il-jid-36758"
+  },
   "423dec720851bcef92739ad47430b79d77517c14": {
    "company": "Vertex Pharmaceuticals",
    "first_seen": "2026-10-08T05:57:20.218284+00:00",
@@ -6625,6 +6654,14 @@
    "title": "Health Economics and Market Access Manager ANZ, Electrophysiology",
    "url": "https://www.careers.jnj.com/en/jobs/r-094439/health-economics-and-market-access-manager-anz-electrophysiology/"
   },
+  "5b620fd6ddb0680b7a0f088f632dc6fd029b2e56": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-08T00:28:55.328235+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 RDQA External Partner Oversight Intern",
+   "url": "https://careers.abbvie.com/en/job/2027-rdqa-external-partner-oversight-intern-in-north-chicago-il-jid-36760"
+  },
   "5b96fb23d27a44bb23ff53e22a95f6c58368bc92": {
    "company": "AstraZeneca",
    "first_seen": "2026-07-31T22:40:41.174755+00:00",
@@ -6686,6 +6723,14 @@
    "match": "program",
    "title": "2027 Future Talent Program - Process/Project Engineer - Global Engineering Solutions Co-op, Kansas, De Soto",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Kansas---De-Soto/XMLNAME-2026-Future-Talent-Program---Associate-Specialist--Process-Engineer---Global-Engineering-Solutions-Co-op--Summer-Fall-2026-Start-_R392762/apply"
+  },
+  "5c1736b12ecdf46055e4a07ce14c5ca6723d3025": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-08T00:28:55.328235+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 R&D Process Engineering Intern (PhD)",
+   "url": "https://careers.abbvie.com/en/job/2027-r-and-d-process-engineering-intern-phd-in-north-chicago-il-jid-36764"
   },
   "5c1c28be716f503450fc24df63a907c45ecf3112": {
    "company": "Medpace",
@@ -6978,6 +7023,14 @@
    "location": "Cincinnati, Ohio, United States",
    "skipped": "undergrad-only",
    "title": "Quality Assurance (QA) Intern - Spring 2027"
+  },
+  "605a2e2e4f3c6e356aaf9f2a89361f0a9321fb45": {
+   "company": "Thermo Fisher Scientific",
+   "first_seen": "2026-12-08T00:28:55.328235+00:00",
+   "location": "Hillsboro, Oregon, United States of America",
+   "match": "program",
+   "title": "Co-op, Research & Development",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hillsboro-Oregon-USA/Co-op--Research---Development_R-01366598-1/apply"
   },
   "60ab7e13302b9c6bfc9a61355c4f009793a2bae8": {
    "company": "Gilead Sciences",
@@ -7296,6 +7349,14 @@
    "match": "program",
    "title": "Intern - Legal & Compliance\u00a0-\u00a0Intellectual Property",
    "url": "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---California---Foster-City/Intern---Legal---Compliance---Intellectual-Property_R0054779"
+  },
+  "6587e6bdac0ddc7a4d581178b1330a34cd972543": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-08T00:28:55.328235+00:00",
+   "location": "Mettawa, IL",
+   "match": "program",
+   "title": "2027 Customer Solutions Specialist (CSS) Intern",
+   "url": "https://careers.abbvie.com/en/job/2027-customer-solutions-specialist-css-intern-in-mettawa-il-jid-36767"
   },
   "65a2fc8c5e52a5e8064c4822e7c5a93d864165e7": {
    "company": "AbbVie",
@@ -8528,6 +8589,14 @@
    "match": "early-stage",
    "title": "Patient Marketing Manager - Epilepsy",
    "url": "https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5444644008"
+  },
+  "766e832f953c56c756a7d24abcf89b7a789311a1": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-08T00:28:55.328235+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 Human Factors Center of Excellence Intern",
+   "url": "https://careers.abbvie.com/en/job/2027-human-factors-center-of-excellence-intern-in-north-chicago-il-jid-36749"
   },
   "76848c8f63de2c23f1c2a53f0469282fa9fc2914": {
    "company": "Ultragenyx",
@@ -12297,6 +12366,14 @@
    "title": "Global Category Manager - Market Access, HCP, HCO",
    "url": "https://jobs.takeda.com/job/boston/global-category-manager-market-access-hcp-hco/1113/102356436496"
   },
+  "ad17361bb3db207275a9845417800e313b81a411": {
+   "company": "Novo Nordisk",
+   "first_seen": "2026-12-08T00:28:55.328235+00:00",
+   "location": "United States, Plainsboro",
+   "match": "early-stage",
+   "title": "Brand Manager, Rare Bleeding HCP Experience",
+   "url": "https://www.novonordisk.com/careers/find-a-job/job-ad.html?id=349314.en_US"
+  },
   "ad1fb0f8517cc0b642531cc4c05bcc2fa6588576": {
    "company": "Medpace",
    "first_seen": "2026-07-15T19:37:08.789805+00:00",
@@ -13512,6 +13589,14 @@
    "match": "program",
    "title": "2027 Future Talent Program \u2013 Regulated Bioanalytical Sciences \u2013 Intern",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Pennsylvania---Lower-Gwynedd-Township-Spring-House/XMLNAME-2027-Future-Talent-Program---Regulated-Bioanalytical-Sciences---Intern_R412941/apply"
+  },
+  "bc22bb1a48cede7c884973e47574d5094b1e0d7f": {
+   "company": "Takeda",
+   "first_seen": "2026-12-08T00:28:55.328235+00:00",
+   "location": "Boston, MA",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Complex Ex Vivo Models & New Approach Methodologies (NAMs) Intern",
+   "url": "https://jobs.takeda.com/job/boston/2027-summer-internship-program-complex-ex-vivo-models-and-new-approach-methodologies-nams-intern/1113/104314888832"
   },
   "bc293898999ae2f2e3798dafe7ccfa4b86f6da88": {
    "company": "Sanofi",
@@ -15326,6 +15411,14 @@
    "match": "program",
    "title": "2027 Future Talent Program - Commercial Leadership Development Program MBA Intern",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Pennsylvania---North-Wales-Upper-Gwynedd/XMLNAME-2027-Future-Talent-Program---Commercial-Leadership-Development-Program-MBA-Intern_R422769-1/apply"
+  },
+  "d7ca9560b04a18581dae47507f22e12dc565fce8": {
+   "company": "Merck",
+   "first_seen": "2026-12-08T00:28:55.328235+00:00",
+   "location": "Boston, Massachusetts, United States of America",
+   "match": "program",
+   "title": "2027 Future Talent Program - Biochemistry and Biophysics Pharmacology - Intern",
+   "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Massachusetts---Boston-MA-Parcel-B-Laboratory/XMLNAME-2027-Future-Talent-Program---Biochemistry-and-Biophysics-Pharmacology---Intern_R428597/apply"
   },
   "d7e96e4cb2d0356603d71cf7b031a84942c159b3": {
    "company": "AstraZeneca",

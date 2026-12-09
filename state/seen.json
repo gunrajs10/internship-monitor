@@ -1,99 +1,104 @@
 {
  "failing": {
+  "Agilent Technologies": {
+   "reason": "https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs failed after 3 attempts: HTTP 429",
+   "since": "2026-12-09T00:03:24.934004+00:00",
+   "streak": 1
+  },
   "Amgen": {
    "reason": "https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 80
+   "streak": 81
   },
   "AstraZeneca": {
    "reason": "https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 80
+   "streak": 81
   },
   "Biogen": {
    "reason": "https://biibhr.wd3.myworkdayjobs.com/wday/cxs/biibhr/external/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 80
+   "streak": 81
   },
   "Bristol Myers Squibb": {
    "reason": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 4
+   "streak": 5
   },
   "GSK": {
    "reason": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 80
+   "streak": 81
   },
   "Genentech": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/ROG-A2O-GENE/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 80
+   "streak": 81
   },
   "Gilead Sciences": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 80
+   "streak": 81
   },
   "Illumina": {
    "reason": "https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 80
+   "streak": 81
   },
   "Kite Pharma": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/kitepharmacareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 80
+   "streak": 81
   },
   "Labcorp": {
    "reason": "https://careers.labcorp.com/widgets failed after 3 attempts: HTTP 404",
    "since": "2026-11-12T17:33:04.510498+00:00",
-   "streak": 97
+   "streak": 98
   },
   "Moderna": {
    "reason": "https://modernatx.wd1.myworkdayjobs.com/wday/cxs/modernatx/M_tx/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 80
+   "streak": 81
   },
   "Neurocrine Biosciences": {
    "reason": "https://neurocrine.wd5.myworkdayjobs.com/wday/cxs/neurocrine/NeurocrineCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 80
+   "streak": 81
   },
   "Novartis": {
    "reason": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 80
+   "streak": 81
   },
   "Pfizer": {
    "reason": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 4
+   "streak": 5
   },
   "Regeneron": {
    "reason": "https://regeneron.wd1.myworkdayjobs.com/wday/cxs/regeneron/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 80
+   "streak": 81
   },
   "Roche": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 80
+   "streak": 81
   },
   "Sanofi": {
    "reason": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 80
+   "streak": 81
   },
   "Tempus AI": {
    "reason": "https://tempus.wd5.myworkdayjobs.com/wday/cxs/tempus/Tempus_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-28T17:29:43.017235+00:00",
-   "streak": 31
+   "streak": 32
   },
   "Vertex Pharmaceuticals": {
    "reason": "https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/Vertex_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-08T00:28:55.328235+00:00",
-   "streak": 3
+   "streak": 4
   }
  },
  "failures": {
@@ -1568,6 +1573,14 @@
    "match": "early-stage",
    "title": "National Sales Training Manager, Psychiatry (West Region)",
    "url": "https://job-boards.greenhouse.io/axsometherapeutics/jobs/5985938004"
+  },
+  "1562f3a361229008215d2fe2abcb6b1168f6fde3": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-09T00:03:24.934004+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 RDQA AI Tools Intern",
+   "url": "https://careers.abbvie.com/en/job/2027-rdqa-ai-tools-intern-in-north-chicago-il-jid-36835"
   },
   "15718972d9318e41c3d562c0d8a5c194e4b7f218": {
    "company": "Pfizer",
@@ -3214,6 +3227,13 @@
    "title": "Manager, Marketing Operations for Trauma and Extremities- Orthopedics",
    "url": "https://www.careers.jnj.com/en/jobs/r-092978/manager-marketing-operations-for-trauma-and-extremities-orthopedics/"
   },
+  "2bf1b22bcf40773aa84a5fb8b387f3ca7b554cf8": {
+   "company": "Medpace",
+   "first_seen": "2026-12-09T00:03:24.934004+00:00",
+   "location": "Cincinnati, Ohio, United States",
+   "skipped": "undergrad-only",
+   "title": "Information Security Intern- Summer 2027"
+  },
   "2c0e0eb299b3238023026e91912c692472d6df36": {
    "company": "Roche",
    "first_seen": "2026-07-28T21:45:15.519623+00:00",
@@ -3346,6 +3366,14 @@
    "match": "early-stage",
    "title": "Manager, Global Clinical Supply Chain Planning",
    "url": "https://jobs.takeda.com/job/boston/manager-global-clinical-supply-chain-planning/1113/99420882336"
+  },
+  "2dcbf925055eddc79861a01e0400593807a19539": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-09T00:03:24.934004+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
+   "url": "https://careers.abbvie.com/en/job/2027-global-patient-safety-advanced-capabilities-and-ai-acceleration-intern-in-north-chicago-il-jid-36836"
   },
   "2e26ec851579dbdaac87913b92f18398a0de8de5": {
    "company": "BridgeBio",
@@ -4877,6 +4905,14 @@
    "title": "Commercial Analytics Manager (Crenessity)",
    "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego-One-Paseo/Commercial-Analytics-Manager_R7085"
   },
+  "42eeaedb84555e66102a3ceb0d1ce8518e2632c5": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-09T00:03:24.934004+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 Medical Device & Combination Product Quality Intern",
+   "url": "https://careers.abbvie.com/en/job/2027-medical-device-and-combination-product-quality-intern-in-north-chicago-il-jid-36821"
+  },
   "430b9697b4da49cf40ff54d4d3c8ea959dd4d860": {
    "company": "Roche",
    "first_seen": "2026-07-15T06:28:41.532995+00:00",
@@ -5737,6 +5773,14 @@
    "match": "program",
    "title": "Technical Operations Co-op",
    "url": "https://www.careers.jnj.com/en/jobs/r-100885/technical-operations-co-op/"
+  },
+  "4e7fe8a9a45a7d15157a76e279ccbef928314064": {
+   "company": "Medpace",
+   "first_seen": "2026-12-09T00:03:24.934004+00:00",
+   "location": "Cincinnati, Ohio, United States",
+   "match": "program",
+   "title": "Software Development Co-Op - Summer 2027",
+   "url": "https://careers.medpace.com/jobs/14082?lang=en-us"
   },
   "4e8e16d62475fbc3a197e8ae47f1c6744e918a32": {
    "company": "Medpace",
@@ -8760,6 +8804,14 @@
    "title": "Grad Intern - Global Patient Safety (Summer 2027)",
    "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Global-Patient-Safety--Summer-2027-_R-260757"
   },
+  "7796732c4334764819a88b6805fdcb7d2b5f2230": {
+   "company": "Johnson & Johnson",
+   "first_seen": "2026-12-09T00:03:24.934004+00:00",
+   "location": "Raritan / Cincinnati",
+   "match": "early-stage",
+   "title": "Manager, Strategic Insights - MedTech",
+   "url": "https://www.careers.jnj.com/en/jobs/r-114852/manager-strategic-insights-medtech/"
+  },
   "77ad9ccd25da2d622ac322c869bd64a0f2ec0ba3": {
    "company": "Amgen",
    "first_seen": "2026-11-13T20:53:00.123025+00:00",
@@ -8871,6 +8923,14 @@
    "match": "early-stage",
    "title": "UPLIZNA gMG Medical Marketing, Manager",
    "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---Pennsylvania---Philadelphia/UPLIZNA-gMG-Medical-Marketing--Manager_R-252082-1"
+  },
+  "78871dbe623c1846509ad14907316c88d0137402": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-09T00:03:24.934004+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 Audit & Inspection Intern",
+   "url": "https://careers.abbvie.com/en/job/2027-audit-and-inspection-intern-in-north-chicago-il-jid-36828"
   },
   "789f8cb3d5d88949ae42bea874fe68708aeaa682": {
    "company": "Johnson & Johnson",
@@ -9942,6 +10002,14 @@
    "match": "early-stage",
    "title": "Senior Technical Product Manager",
    "url": "https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/Chicago/Senior-Technical-Product-Manager_JR202600601"
+  },
+  "8bf6051a0f8daeaada6354e4ab909fbdaecfa0f0": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-09T00:03:24.934004+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 Global Knowledge Management & Digital Collaboration Intern",
+   "url": "https://careers.abbvie.com/en/job/2027-global-knowledge-management-and-digital-collaboration-intern-in-north-chicago-il-jid-36826"
   },
   "8bf738855d0e22aa46d83131c49488197ad2747b": {
    "company": "Amgen",
@@ -13745,6 +13813,14 @@
    "title": "Technology TS AM CBT Off Cycle Co-Op",
    "url": "https://www.careers.jnj.com/en/jobs/r-099831/technology-ts-am-cbt-off-cycle-co-op/"
   },
+  "bd4e15b3e6156f24cb805fcf2056019bec101b13": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-09T00:03:24.934004+00:00",
+   "location": "Mettawa, IL",
+   "match": "early-stage",
+   "title": "Manager, Market Access and Insights",
+   "url": "https://careers.abbvie.com/en/job/manager-market-access-and-insights-in-mettawa-il-jid-36809"
+  },
   "bd6464ac6f6f0e1ee98eef91a80b989ac6d08864": {
    "company": "Johnson & Johnson",
    "first_seen": "2026-11-24T21:08:51.709903+00:00",
@@ -14516,6 +14592,14 @@
    "title": "Intern \u2013 CFO - IT (Cloud Platform)",
    "url": "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---North-Carolina---Raleigh/Intern---CFO---IT--Cloud-Platform-_R0054839"
   },
+  "c9eb73dfda8fdb13a76d09aa9deccbd9cda0ab42": {
+   "company": "Thermo Fisher Scientific",
+   "first_seen": "2026-12-09T00:03:24.934004+00:00",
+   "location": "Hillsboro, Oregon, United States of America",
+   "match": "program",
+   "title": "Sr. Co-op, Research & Development",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hillsboro-Oregon-USA/Sr-Co-op--Research---Development_R-01366614/apply"
+  },
   "ca294da5ff223986a586b6a6e7591ab0edeb76b1": {
    "company": "Lonza",
    "first_seen": "2026-07-28T17:45:13.192092+00:00",
@@ -14950,6 +15034,14 @@
    "match": "program",
    "title": "Spring Co-Op 2027, Drug Product Development - Cell Therapy Cryopreservation",
    "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Boston-MA/Vertex-Spring-Co-Op-2027--Process-Development_REQ-30508-1"
+  },
+  "d0a12a935f2df88dd3fdd53f74ce46a377ae13c1": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-09T00:03:24.934004+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 Clinical Supply Project Management Intern",
+   "url": "https://careers.abbvie.com/en/job/2027-clinical-supply-project-management-intern-in-north-chicago-il-jid-36833"
   },
   "d0be0e13ce1307cc127ccbe4f4354ab8d81fa350": {
    "company": "Pfizer",

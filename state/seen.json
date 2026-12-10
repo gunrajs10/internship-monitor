@@ -3,102 +3,102 @@
   "Agilent Technologies": {
    "reason": "https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-09T00:03:24.934004+00:00",
-   "streak": 4
+   "streak": 5
   },
   "Amgen": {
    "reason": "https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 84
+   "streak": 85
   },
   "AstraZeneca": {
    "reason": "https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 84
+   "streak": 85
   },
   "Biogen": {
    "reason": "https://biibhr.wd3.myworkdayjobs.com/wday/cxs/biibhr/external/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 84
+   "streak": 85
   },
   "Bristol Myers Squibb": {
    "reason": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 8
+   "streak": 9
   },
   "GSK": {
    "reason": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 84
+   "streak": 85
   },
   "Genentech": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/ROG-A2O-GENE/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 84
+   "streak": 85
   },
   "Gilead Sciences": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 84
+   "streak": 85
   },
   "Illumina": {
    "reason": "https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 84
+   "streak": 85
   },
   "Kite Pharma": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/kitepharmacareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 84
+   "streak": 85
   },
   "Labcorp": {
    "reason": "https://careers.labcorp.com/widgets failed after 3 attempts: HTTP 404",
    "since": "2026-11-12T17:33:04.510498+00:00",
-   "streak": 101
+   "streak": 102
   },
   "Moderna": {
    "reason": "https://modernatx.wd1.myworkdayjobs.com/wday/cxs/modernatx/M_tx/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 84
+   "streak": 85
   },
   "Neurocrine Biosciences": {
    "reason": "https://neurocrine.wd5.myworkdayjobs.com/wday/cxs/neurocrine/NeurocrineCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 84
+   "streak": 85
   },
   "Novartis": {
    "reason": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 84
+   "streak": 85
   },
   "Pfizer": {
    "reason": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 8
+   "streak": 9
   },
   "Regeneron": {
    "reason": "https://regeneron.wd1.myworkdayjobs.com/wday/cxs/regeneron/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 84
+   "streak": 85
   },
   "Roche": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 84
+   "streak": 85
   },
   "Sanofi": {
    "reason": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 84
+   "streak": 85
   },
   "Tempus AI": {
    "reason": "https://tempus.wd5.myworkdayjobs.com/wday/cxs/tempus/Tempus_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-28T17:29:43.017235+00:00",
-   "streak": 35
+   "streak": 36
   },
   "Vertex Pharmaceuticals": {
    "reason": "https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/Vertex_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-08T00:28:55.328235+00:00",
-   "streak": 7
+   "streak": 8
   }
  },
  "failures": {
@@ -457,6 +457,14 @@
    "match": "program",
    "title": "Intern - Corporate Affairs - Public Affairs (Global)",
    "url": "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---California---Foster-City/Intern---Commercial---Corporate-Affairs---Public-Affairs--Global-_R0054710"
+  },
+  "04048b5aeb7f4437e5556f7cb9731278e508ba2d": {
+   "company": "BioMarin",
+   "first_seen": "2026-12-10T04:06:09.591453+00:00",
+   "location": "San Rafael, United States",
+   "match": "early-stage",
+   "title": "(CW) GEO Supply Chain Operations Associate (contract)",
+   "url": "https://www.biomarin.com/job/cw-geo-supply-chain-operations-associate-contract/"
   },
   "041344df3714d2454a3cd91d0bf9e8b45e884129": {
    "company": "Labcorp",
@@ -5360,6 +5368,14 @@
    "title": "Associate Forecasting Manager - GLP-1 Diabetes",
    "url": "https://www.novonordisk.com/careers/find-a-job/job-ad.html?id=349943.en_US"
   },
+  "48e2deae89b071d7b7e77f5a23cefe35d6783b36": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-10T04:06:09.591453+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 Technical Operations Intern - Drug Product Pilot Plant",
+   "url": "https://careers.abbvie.com/en/job/2027-technical-operations-intern-drug-product-pilot-plant-in-north-chicago-il-jid-36886"
+  },
   "48f1a5e2b3d757d10a80d1bbeec14e836063da6b": {
    "company": "Sanofi",
    "first_seen": "2026-10-05T21:28:12.148196+00:00",
@@ -7231,6 +7247,14 @@
    "title": "Senior Specialist, Supply Chain Management - Master Data New Products",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---North-Carolina---Wilson/Senior-Specialist--Supply-Chain-Management---Master-Data-New-Products_R428733-2/apply"
   },
+  "62cdcfae214ed643c100e17270516763ff94b127": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-10T04:06:09.591453+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 Analytical R&D Intern - Peptide Analytical Science (PhD)",
+   "url": "https://careers.abbvie.com/en/job/2027-analytical-r-and-d-intern-peptide-analytical-science-phd-in-north-chicago-il-jid-36917"
+  },
   "62f065a7c4c1f5ebb2342a3fdb08d2124b37b381": {
    "company": "Bristol Myers Squibb",
    "first_seen": "2026-10-27T18:40:14.058319+00:00",
@@ -8245,6 +8269,14 @@
    "title": "Discovery Medicinal Chemistry Internship",
    "url": "https://www.careers.jnj.com/en/jobs/r-103050/discovery-medicinal-chemistry-internship/"
   },
+  "70a8dc6e0d7df9042b36b0812dfd212468c86b3f": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-10T04:06:09.591453+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 Translational Safety Pharmacology New Approach Methodologies (NAMs) Intern",
+   "url": "https://careers.abbvie.com/en/job/2027-translational-safety-pharmacology-new-approach-methodologies-nams-intern-in-north-chicago-il-jid-36919"
+  },
   "70bc6d60afac14a15837d9c4c0fda7fcf9c36206": {
    "company": "Johnson & Johnson",
    "first_seen": "2026-08-31T23:49:14.966795+00:00",
@@ -9019,6 +9051,14 @@
    "title": "US Oncology Pricing & Contracting Strategy Manager",
    "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/USA---Pennsylvania---Philadelphia/US-Oncology-Pricing---Contracting-Strategy-Manager_446480"
   },
+  "79e5cca0cc1af08f2ebdd4830c2f60cb88f55f46": {
+   "company": "Merck",
+   "first_seen": "2026-12-10T04:06:09.591453+00:00",
+   "location": "Rahway, New Jersey, United States of America",
+   "match": "program",
+   "title": "2027 Future Talent Program \u2013 Quantitative Pharmacology & Pharmacometrics \u2013 Intern",
+   "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Quantitative-Pharmacology---Pharmacometrics---Intern_R412399/apply"
+  },
   "7a17ac6c663de1ce28399b3444d725a0e1bf75f4": {
    "company": "Johnson & Johnson",
    "first_seen": "2026-10-12T07:19:23.604577+00:00",
@@ -9160,6 +9200,14 @@
    "location": "US - North Carolina - Holly Springs",
    "title": "Associate Fuel Rotational Program \u2013 Holly Springs, NC",
    "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---North-Carolina---Holly-Springs/Associate-Fuel-Rotational-Program---Holly-Springs--NC_R-250290"
+  },
+  "7d6922c640d8e0eac6e4e377544106bd0b4f64fa": {
+   "company": "Merck",
+   "first_seen": "2026-12-10T04:06:09.591453+00:00",
+   "location": "Boston, Massachusetts, United States of America",
+   "match": "program",
+   "title": "2027 Future Talent Program - Discovery Oncology - Intern",
+   "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Massachusetts---Boston-MA-Parcel-B-Laboratory/XMLNAME-2027-Future-Talent-Program---Discovery-Oncology---Intern_R430097/apply"
   },
   "7d76ef58361f10edd34dbd89e4a7598ce4e1c715": {
    "company": "Merck",
@@ -11267,6 +11315,14 @@
    "match": "program",
    "title": "2027 Future Talent Program - Vaccines Process Research & Development Downstream - Co-Op",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---Vaccines-Process-Research---Development-Downstream---Co-Op_R413127/apply"
+  },
+  "9e0cf75a72b3fd81f811a7a5a84901c20883d7e9": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-10T04:06:09.591453+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD)",
+   "url": "https://careers.abbvie.com/en/job/2027-qtas-quantitative-translational-and-adme-sciences-intern-phd-in-north-chicago-il-jid-36911"
   },
   "9e2389299fee017108da66cce9ae1d151af45307": {
    "company": "AstraZeneca",
@@ -13528,6 +13584,14 @@
    "title": "Sr Finance Analyst Acct and Tax Report",
    "url": "https://www.careers.jnj.com/en/jobs/r-109869/sr-finance-analyst-acct-and-tax-report/"
   },
+  "b9a9fbcf7928e350affffc7cac1f2435886f37eb": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-10T04:06:09.591453+00:00",
+   "location": "North Chicago, IL",
+   "match": "program",
+   "title": "2027 Computational Chemistry Intern (PhD)",
+   "url": "https://careers.abbvie.com/en/job/2027-computational-chemistry-intern-phd-in-north-chicago-il-jid-36912"
+  },
   "b9c00e7ddb70adb923b922f3ef9c57f8d2597883": {
    "company": "Neurocrine Biosciences",
    "first_seen": "2026-11-09T23:25:23.286787+00:00",
@@ -15294,6 +15358,14 @@
    "title": "2027 Future Talent Program - Data Science - Intern",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---Data-Science---Intern_R413312/apply"
   },
+  "d2f8302c479ed34a703c5ebfeb310530c44532a9": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-10T04:06:09.591453+00:00",
+   "location": "South San Francisco, CA",
+   "match": "program",
+   "title": "2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD)",
+   "url": "https://careers.abbvie.com/en/job/2027-qtas-quantitative-translational-and-adme-sciences-intern-phd-in-south-san-francisco-ca-jid-36909"
+  },
   "d3561af6f5826163618e37647361ad3467426c8b": {
    "company": "Biogen",
    "first_seen": "2026-10-02T19:15:52.321599+00:00",
@@ -15674,6 +15746,14 @@
    "match": "program",
    "title": "DS Education & Marketing Summer Intern 2027",
    "url": "https://www.careers.jnj.com/en/jobs/r-105431/ds-education-marketing-summer-intern-2027/"
+  },
+  "d8144f97f630178cee1a579aadb7ee31743ca4eb": {
+   "company": "Johnson & Johnson",
+   "first_seen": "2026-12-10T04:06:09.591453+00:00",
+   "location": "Oklahoma City",
+   "match": "early-stage",
+   "title": "Field Reimbursement Manager, Dermatology \u2013 Oklahoma City, OK \u2013 Patient Engagement & Customer Solutions (PECS)",
+   "url": "https://www.careers.jnj.com/en/jobs/r-115026/field-reimbursement-manager-dermatology-oklahoma-city-ok-patient-engagement-customer-solutions-pecs/"
   },
   "d8258755dec2de0bbfa4131787f2bc7f932ed8f4": {
    "company": "Gilead Sciences",

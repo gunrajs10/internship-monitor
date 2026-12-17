@@ -3,102 +3,102 @@
   "Agilent Technologies": {
    "reason": "https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-09T00:03:24.934004+00:00",
-   "streak": 24
+   "streak": 25
   },
   "Amgen": {
    "reason": "https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 104
+   "streak": 105
   },
   "AstraZeneca": {
    "reason": "https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 104
+   "streak": 105
   },
   "Biogen": {
    "reason": "https://biibhr.wd3.myworkdayjobs.com/wday/cxs/biibhr/external/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 104
+   "streak": 105
   },
   "Bristol Myers Squibb": {
    "reason": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 28
+   "streak": 29
   },
   "GSK": {
    "reason": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 104
+   "streak": 105
   },
   "Genentech": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/ROG-A2O-GENE/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 104
+   "streak": 105
   },
   "Gilead Sciences": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 104
+   "streak": 105
   },
   "Illumina": {
    "reason": "https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-13T14:24:07.914390+00:00",
-   "streak": 12
+   "streak": 13
   },
   "Kite Pharma": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/kitepharmacareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 104
+   "streak": 105
   },
   "Labcorp": {
    "reason": "https://careers.labcorp.com/widgets failed after 3 attempts: HTTP 404",
    "since": "2026-11-12T17:33:04.510498+00:00",
-   "streak": 121
+   "streak": 122
+  },
+  "Medpace": {
+   "reason": "https://careers.medpace.com/api/jobs?keyword=intern&limit=100&page=1 failed after 3 attempts: ConnectTimeout",
+   "since": "2026-12-17T18:58:42.320779+00:00",
+   "streak": 1
   },
   "Moderna": {
    "reason": "https://modernatx.wd1.myworkdayjobs.com/wday/cxs/modernatx/M_tx/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 104
+   "streak": 105
   },
   "Neurocrine Biosciences": {
    "reason": "https://neurocrine.wd5.myworkdayjobs.com/wday/cxs/neurocrine/NeurocrineCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 104
+   "streak": 105
   },
   "Novartis": {
    "reason": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 104
+   "streak": 105
   },
   "Pfizer": {
    "reason": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 28
+   "streak": 29
   },
   "Regeneron": {
    "reason": "https://regeneron.wd1.myworkdayjobs.com/wday/cxs/regeneron/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 104
+   "streak": 105
   },
   "Roche": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 104
+   "streak": 105
   },
   "Sanofi": {
    "reason": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 104
+   "streak": 105
   },
   "Tempus AI": {
    "reason": "https://tempus.wd5.myworkdayjobs.com/wday/cxs/tempus/Tempus_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-28T17:29:43.017235+00:00",
-   "streak": 55
-  },
-  "Vertex Pharmaceuticals": {
-   "reason": "https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/Vertex_Careers/jobs failed after 3 attempts: HTTP 429",
-   "since": "2026-12-08T00:28:55.328235+00:00",
-   "streak": 27
+   "streak": 56
   }
  },
  "failures": {
@@ -173,6 +173,14 @@
    "location": "US - Cambridge Kendall SQ - MA",
    "skipped": "undergrad-only",
    "title": "Preclinical Mathematical Modeling Internship"
+  },
+  "002f771ee2cbb1b11affd875a98cf2fb835391b0": {
+   "company": "Vertex Pharmaceuticals",
+   "first_seen": "2026-12-17T18:58:42.320779+00:00",
+   "location": "Boston, MA",
+   "match": "program",
+   "title": "Summer 2027 Intern, Clinical Monitoring",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Clinical-Monitoring_REQ-31414-1"
   },
   "0041937d037cb46fe5727260e470e72a787f48f0": {
    "company": "Vertex Pharmaceuticals",
@@ -1091,6 +1099,14 @@
    "match": "early-stage",
    "title": "Medical Affairs  Manager, LATAM",
    "url": "https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/Colombia---Bogota---Remote/Medical-Affairs--Manager--LATAM_43107-JOB"
+  },
+  "0e79e9a67281bd9a168f2c1e3fac0294f9a20f27": {
+   "company": "Vertex Pharmaceuticals",
+   "first_seen": "2026-12-17T18:58:42.320779+00:00",
+   "location": "Boston, MA",
+   "match": "program",
+   "title": "Summer 2027 Intern, Clinical Pharmacology/Pharmacometrics",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Clinical-Pharmacology-Pharmacometrics_REQ-31404-1"
   },
   "0e857551e0b3122c8a7e9be8fa43aeed5d111e21": {
    "company": "Bristol Myers Squibb",
@@ -5138,6 +5154,14 @@
    "title": "Collaboration & Meeting Rooms, Intern",
    "url": "https://www.careers.jnj.com/en/jobs/r-099570/collaboration-meeting-rooms-intern/"
   },
+  "44c64a7a86e3e094b1f59564cb6d5885079b99fa": {
+   "company": "Vertex Pharmaceuticals",
+   "first_seen": "2026-12-17T18:58:42.320779+00:00",
+   "location": "Boston, MA",
+   "match": "program",
+   "title": "Summer 2027 Intern, Statistical Programming",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1"
+  },
   "44d6e7b8517b69ecd0ca9c6c913a8aa4580278f8": {
    "company": "Roche",
    "first_seen": "2026-07-15T06:28:41.532995+00:00",
@@ -7479,6 +7503,14 @@
    "title": "2027 Future Talent Program \u2013 Pharmaceutical Operations Intern",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Pharmaceutical-Operations-Intern_R413111/apply"
   },
+  "645d5a9c118a2630172ee08a81a9a6b860c99fa6": {
+   "company": "Vertex Pharmaceuticals",
+   "first_seen": "2026-12-17T18:58:42.320779+00:00",
+   "location": "Boston, MA",
+   "match": "program",
+   "title": "Summer 2027 Intern, Revenue Accounting",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Revenue-Accounting_REQ-31401-1"
+  },
   "64760127755b78e9edfbb29714b6f142c7caf747": {
    "company": "Regeneron",
    "first_seen": "2026-10-28T19:31:18.169644+00:00",
@@ -8805,6 +8837,14 @@
    "skipped": "undergrad-only",
    "title": "2027 Summer Co Op IVB Cell Biology Cambridge MA"
   },
+  "759b39f4bca133b62c8776ebe3654ff90665335f": {
+   "company": "Vertex Pharmaceuticals",
+   "first_seen": "2026-12-17T18:58:42.320779+00:00",
+   "location": "San Diego, CA",
+   "match": "program",
+   "title": "Summer Intern 2027, Chemistry/Chemical Biology",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/San-Diego-CA/Summer-Intern-2027--Chemistry-Chemical-Biology_REQ-32001-1"
+  },
   "75b20fec7cdd71a45ca56c16158484f1a977059b": {
    "company": "Thermo Fisher Scientific",
    "first_seen": "2026-09-12T00:37:00.191485+00:00",
@@ -9652,6 +9692,14 @@
    "match": "early-stage",
    "title": "Assistant General Counsel, Innovative Medicine Supply Chain",
    "url": "https://www.careers.jnj.com/en/jobs/r-077537/assistant-general-counsel-innovative-medicine-supply-chain/"
+  },
+  "82aff0a723e21beb96cb2be72fcd3dea31579f6c": {
+   "company": "Vertex Pharmaceuticals",
+   "first_seen": "2026-12-17T18:58:42.320779+00:00",
+   "location": "Boston, MA",
+   "match": "program",
+   "title": "Summer Intern 2027, Structural and Physical Characterization",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2"
   },
   "82ec65f618ef23ed6db294a86bc1d27ae8b41ef3": {
    "company": "Tempus AI",
@@ -11508,6 +11556,14 @@
    "title": "2027 Future Talent Program - Vaccines Process Research & Development Downstream - Co-Op",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---Vaccines-Process-Research---Development-Downstream---Co-Op_R413127/apply"
   },
+  "9dec4cbcb445a484f15fb21442a9cfb018896585": {
+   "company": "Vertex Pharmaceuticals",
+   "first_seen": "2026-12-17T18:58:42.320779+00:00",
+   "location": "Boston, MA",
+   "match": "program",
+   "title": "Summer 2027 Intern, Statistical Programming (Remote)",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1"
+  },
   "9e0cf75a72b3fd81f811a7a5a84901c20883d7e9": {
    "company": "AbbVie",
    "first_seen": "2026-12-10T04:06:09.591453+00:00",
@@ -12442,6 +12498,14 @@
    "match": "early-stage",
    "title": "Emerging Capability & Strategic Transition Analyst",
    "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Cambridge-MA/Emerging-Capability---Strategic-Transition-Analyst_R2855879"
+  },
+  "a99ccea7c68f28618da515b57811afeeca8d1f82": {
+   "company": "Vertex Pharmaceuticals",
+   "first_seen": "2026-12-17T18:58:42.320779+00:00",
+   "location": "San Diego, CA",
+   "match": "program",
+   "title": "Summer Intern 2027, Medicinal Chemistry",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/San-Diego-CA/Summer-Intern-2027--Medicinal-Chemistry_REQ-32000-1"
   },
   "a9e928af800cd6b1ce3f72adf001bc568b02011d": {
    "company": "Johnson & Johnson",
@@ -15506,6 +15570,14 @@
    "title": "Med Affairs Autoantibody Summer Intern",
    "url": "https://www.careers.jnj.com/en/jobs/r-104121/med-affairs-autoantibody-summer-intern/"
   },
+  "d1d1ba25f78d10d8d9e0578e764688f2fd3341ac": {
+   "company": "Vertex Pharmaceuticals",
+   "first_seen": "2026-12-17T18:58:42.320779+00:00",
+   "location": "Boston, MA",
+   "match": "program",
+   "title": "Summer 2027 Intern, Biometrics & Real World Evidence",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Biometrics---Real-World-Evidence_REQ-31412"
+  },
   "d1e19626dcc03026c8d59c7c543805c463c1ff35": {
    "company": "Johnson & Johnson",
    "first_seen": "2026-10-30T19:18:37.377475+00:00",
@@ -17323,6 +17395,14 @@
    "title": "Data Engineer Intern - Summer 2027",
    "url": "https://careers.medpace.com/jobs/14444?lang=en-us"
   },
+  "ea91379676c22524b69cb245d014c8f3846de5f3": {
+   "company": "Vertex Pharmaceuticals",
+   "first_seen": "2026-12-17T18:58:42.320779+00:00",
+   "location": "Boston, MA",
+   "match": "program",
+   "title": "Summer 2027 Intern, Epidemiology (Remote)",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Epidemiology--Remote-_REQ-31418"
+  },
   "ead330d33942064aa441f0e7107e8dcd869abdde": {
    "company": "Neurocrine Biosciences",
    "first_seen": "2026-10-06T19:30:17.763941+00:00",
@@ -17424,6 +17504,14 @@
    "match": "early-stage",
    "title": "Senior Business Product Manager, Omnichannel Enablement",
    "url": "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/Senior-Business-Product-Manager--Omnichannel-Enablement_202603-108366-1"
+  },
+  "ec501f3c58109151db948a9ff5353339fddf2f32": {
+   "company": "Vertex Pharmaceuticals",
+   "first_seen": "2026-12-17T18:58:42.320779+00:00",
+   "location": "Boston, MA",
+   "match": "program",
+   "title": "Summer 2027 Intern, Patient and Site Engagement",
+   "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Patient-and-Site-Engagement_REQ-31415-1"
   },
   "ec9239c476635804ba0784e21ec13aaf2ae8c976": {
    "company": "Sanofi",

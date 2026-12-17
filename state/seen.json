@@ -3,102 +3,102 @@
   "Agilent Technologies": {
    "reason": "https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-09T00:03:24.934004+00:00",
-   "streak": 22
+   "streak": 23
   },
   "Amgen": {
    "reason": "https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 102
+   "streak": 103
   },
   "AstraZeneca": {
    "reason": "https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 102
+   "streak": 103
   },
   "Biogen": {
    "reason": "https://biibhr.wd3.myworkdayjobs.com/wday/cxs/biibhr/external/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 102
+   "streak": 103
   },
   "Bristol Myers Squibb": {
    "reason": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 26
+   "streak": 27
   },
   "GSK": {
    "reason": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 102
+   "streak": 103
   },
   "Genentech": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/ROG-A2O-GENE/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 102
+   "streak": 103
   },
   "Gilead Sciences": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 102
+   "streak": 103
   },
   "Illumina": {
    "reason": "https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-13T14:24:07.914390+00:00",
-   "streak": 10
+   "streak": 11
   },
   "Kite Pharma": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/kitepharmacareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 102
+   "streak": 103
   },
   "Labcorp": {
    "reason": "https://careers.labcorp.com/widgets failed after 3 attempts: HTTP 404",
    "since": "2026-11-12T17:33:04.510498+00:00",
-   "streak": 119
+   "streak": 120
   },
   "Moderna": {
    "reason": "https://modernatx.wd1.myworkdayjobs.com/wday/cxs/modernatx/M_tx/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 102
+   "streak": 103
   },
   "Neurocrine Biosciences": {
    "reason": "https://neurocrine.wd5.myworkdayjobs.com/wday/cxs/neurocrine/NeurocrineCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 102
+   "streak": 103
   },
   "Novartis": {
    "reason": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 102
+   "streak": 103
   },
   "Pfizer": {
    "reason": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 26
+   "streak": 27
   },
   "Regeneron": {
    "reason": "https://regeneron.wd1.myworkdayjobs.com/wday/cxs/regeneron/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 102
+   "streak": 103
   },
   "Roche": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 102
+   "streak": 103
   },
   "Sanofi": {
    "reason": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 102
+   "streak": 103
   },
   "Tempus AI": {
    "reason": "https://tempus.wd5.myworkdayjobs.com/wday/cxs/tempus/Tempus_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-28T17:29:43.017235+00:00",
-   "streak": 53
+   "streak": 54
   },
   "Vertex Pharmaceuticals": {
    "reason": "https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/Vertex_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-08T00:28:55.328235+00:00",
-   "streak": 25
+   "streak": 26
   }
  },
  "failures": {
@@ -763,6 +763,14 @@
    "title": "Manager, Marketing Operations- Sports",
    "url": "https://www.careers.jnj.com/en/jobs/r-105714/manager-marketing-operations-sports/"
   },
+  "08252b216b7bdbe468bbd3e5717e8d5e6b6bd1b9": {
+   "company": "Takeda",
+   "first_seen": "2026-12-17T07:13:35.362973+00:00",
+   "location": "Lexington, MA",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Analytical Development Intern",
+   "url": "https://jobs.takeda.com/job/lexington/2027-summer-internship-program-analytical-development-intern/1113/104705511600"
+  },
   "0856c46bf13deaa14124f41810893bacbfb85b32": {
    "company": "BioMarin",
    "first_seen": "2026-12-11T07:05:42.650536+00:00",
@@ -1043,6 +1051,14 @@
    "match": "early-stage",
    "title": "Sr. Specialist, FP&A - Oncology Collaborations Finance (Hybrid - NJ or PA)",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/Sr-Specialist--FP-A---Oncology-Collaborations-Finance--Hybrid---NJ-or-PA-_R416927-1/apply"
+  },
+  "0d41e9dcf8324bb71c7338ea9fe03c2c2e5b3a49": {
+   "company": "Takeda",
+   "first_seen": "2026-12-17T07:13:35.362973+00:00",
+   "location": "Lexington, MA",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Quality Systems & Knowledge Management Intern (Cell Bank Center of Excellence)",
+   "url": "https://jobs.takeda.com/job/lexington/2027-summer-internship-program-quality-systems-and-knowledge-management-intern-cell-bank-center-of-/1113/104705512720"
   },
   "0db99ff583cf04426c2158c2107a4d98c462d47e": {
    "company": "BridgeBio",
@@ -5775,6 +5791,14 @@
    "title": "2027 MBA Summer Associate - Finance",
    "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Boston-MA/XMLNAME-2027-MBA-Summer-Associate---Finance_REQ-30197-1"
   },
+  "4cec948add63dd1320c4d8a3f397450e643f6362": {
+   "company": "Takeda",
+   "first_seen": "2026-12-17T07:13:35.362973+00:00",
+   "location": "Los Angeles, CA",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Operational Excellence Champion",
+   "url": "https://jobs.takeda.com/job/los-angeles/2027-summer-internship-program-operational-excellence-champion/1113/104705541312"
+  },
   "4d1653e28e1e853e3ccf2593645b7bd6eae0ef96": {
    "company": "Gilead Sciences",
    "first_seen": "2026-10-16T12:22:40.890095+00:00",
@@ -9967,6 +9991,14 @@
    "title": "Technical Product Manager, Robotics",
    "url": "https://www.careers.jnj.com/en/jobs/r-079348/technical-product-manager-robotics/"
   },
+  "882ca6dbef5b446c573a91eeadcc9b7d7c3d91f7": {
+   "company": "Takeda",
+   "first_seen": "2026-12-17T07:13:35.362973+00:00",
+   "location": "Lexington, MA",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Quality Systems & Data Analytics Intern",
+   "url": "https://jobs.takeda.com/job/lexington/2027-summer-internship-program-quality-systems-and-data-analytics-intern/1113/104705512704"
+  },
   "8858f98e23c7ff779b0e8d5aa01ae16199a50d5b": {
    "company": "Merck",
    "first_seen": "2026-11-09T07:54:51.075163+00:00",
@@ -11072,6 +11104,14 @@
    "title": "Intern - Kite Development - Tech Ops (Process Development)",
    "url": "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---California---Santa-Monica/Intern---Kite-Development---Tech-Ops--Process-Development-_R0054669-1"
   },
+  "98e9e2565dc90b3f5166ffa632035d38c0c57d3c": {
+   "company": "Takeda",
+   "first_seen": "2026-12-17T07:13:35.362973+00:00",
+   "location": "Lexington, MA",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Quality Systems Intern",
+   "url": "https://jobs.takeda.com/job/lexington/2027-summer-internship-program-quality-systems-intern/1113/104705513904"
+  },
   "98ef501ea77e076df7fa748d3b17d6961cffe0aa": {
    "company": "Sanofi",
    "first_seen": "2026-09-11T20:01:54.575518+00:00",
@@ -11451,6 +11491,14 @@
    "match": "early-stage",
    "title": "Operations Finance Analyst",
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-North-Carolina-USA/Operations-Finance-Analyst_R-01363390/apply"
+  },
+  "9d880a6f287f72b8c70fa07b5fef1e7d9c6a2808": {
+   "company": "Takeda",
+   "first_seen": "2026-12-17T07:13:35.362973+00:00",
+   "location": "Cambridge, MA",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Cell Line Development Intern",
+   "url": "https://jobs.takeda.com/job/cambridge/2027-summer-internship-program-cell-line-development-intern/1113/104705545632"
   },
   "9dbeae21ee5f50a7a7969b1d23d593b03c30d779": {
    "company": "Merck",
@@ -14487,6 +14535,14 @@
    "match": "program",
    "title": "Intern - CFO - IT (AI Engineer)",
    "url": "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---North-Carolina---Raleigh/Intern---CFO---IT--AI-Engineer-_R0054744"
+  },
+  "c30a33f1238ed71e426b09f79dff85a855dc3507": {
+   "company": "Takeda",
+   "first_seen": "2026-12-17T07:13:35.362973+00:00",
+   "location": "Lexington, MA",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Particle Characterization for Drug Product Formulations Intern",
+   "url": "https://jobs.takeda.com/job/lexington/2027-summer-internship-program-particle-characterization-for-drug-product-formulations-intern/1113/104705511776"
   },
   "c3217d46f84da9f4f49e198c7f972da41462b181": {
    "company": "Medpace",
@@ -17779,6 +17835,14 @@
    "title": "Intern, Applied Technologies (Summer 2027)",
    "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Norwood-Massachusetts/Intern--Applied-Technologies--Summer-2027-_R19734"
   },
+  "f2255b8c9d00bbd3df110085eb4187ca9a348b86": {
+   "company": "Takeda",
+   "first_seen": "2026-12-17T07:13:35.362973+00:00",
+   "location": "Lexington, MA",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Downstream Process Development Intern",
+   "url": "https://jobs.takeda.com/job/lexington/2027-summer-internship-program-downstream-process-development-intern/1113/104705513360"
+  },
   "f22e83dc919bf3adfbce506ae6285cf82ee563cc": {
    "company": "Johnson & Johnson",
    "first_seen": "2026-09-04T19:51:03.311678+00:00",
@@ -18463,6 +18527,14 @@
    "match": "early-stage",
    "title": "Senior Manager, Regulatory Strategic Planning - Hybrid",
    "url": "https://careers.abbvie.com/en/job/senior-manager-regulatory-strategic-planning-hybrid-in-north-chicago-il-jid-30204"
+  },
+  "fbf60d4a37ec9aa09bdd65e040a07a28f89226a9": {
+   "company": "Takeda",
+   "first_seen": "2026-12-17T07:13:35.362973+00:00",
+   "location": "Los Angeles, CA",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Manufacturing Sciences and Analytical Technologies (MSAT) Lab Intern Scientist",
+   "url": "https://jobs.takeda.com/job/los-angeles/2027-summer-internship-program-manufacturing-sciences-and-analytical-technologies-msat-lab-intern-s/1113/104705512896"
   },
   "fc0a60e74d6ea49201842b89430897080da0c17d": {
    "company": "Roche",

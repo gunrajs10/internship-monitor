@@ -3,107 +3,107 @@
   "Agilent Technologies": {
    "reason": "https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-09T00:03:24.934004+00:00",
-   "streak": 28
+   "streak": 29
   },
   "Amgen": {
    "reason": "https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 108
+   "streak": 109
   },
   "AstraZeneca": {
    "reason": "https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 108
+   "streak": 109
   },
   "Biogen": {
    "reason": "https://biibhr.wd3.myworkdayjobs.com/wday/cxs/biibhr/external/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 108
+   "streak": 109
   },
   "Bristol Myers Squibb": {
    "reason": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 32
+   "streak": 33
   },
   "GSK": {
    "reason": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 108
+   "streak": 109
   },
   "Genentech": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/ROG-A2O-GENE/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 108
+   "streak": 109
   },
   "Gilead Sciences": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 108
+   "streak": 109
   },
   "Illumina": {
    "reason": "https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-13T14:24:07.914390+00:00",
-   "streak": 16
+   "streak": 17
   },
   "Kite Pharma": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/kitepharmacareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 108
+   "streak": 109
   },
   "Labcorp": {
    "reason": "https://careers.labcorp.com/widgets failed after 3 attempts: HTTP 404",
    "since": "2026-11-12T17:33:04.510498+00:00",
-   "streak": 125
+   "streak": 126
   },
   "Medpace": {
    "reason": "https://careers.medpace.com/api/jobs?keyword=intern&limit=100&page=1 failed after 3 attempts: ConnectTimeout",
    "since": "2026-12-17T18:58:42.320779+00:00",
-   "streak": 4
+   "streak": 5
   },
   "Moderna": {
    "reason": "https://modernatx.wd1.myworkdayjobs.com/wday/cxs/modernatx/M_tx/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 108
+   "streak": 109
   },
   "Neurocrine Biosciences": {
    "reason": "https://neurocrine.wd5.myworkdayjobs.com/wday/cxs/neurocrine/NeurocrineCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 108
+   "streak": 109
   },
   "Novartis": {
    "reason": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 108
+   "streak": 109
   },
   "Pfizer": {
    "reason": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 32
+   "streak": 33
   },
   "Regeneron": {
    "reason": "https://regeneron.wd1.myworkdayjobs.com/wday/cxs/regeneron/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 108
+   "streak": 109
   },
   "Roche": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 108
+   "streak": 109
   },
   "Sanofi": {
    "reason": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 108
+   "streak": 109
   },
   "Tempus AI": {
    "reason": "https://tempus.wd5.myworkdayjobs.com/wday/cxs/tempus/Tempus_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-28T17:29:43.017235+00:00",
-   "streak": 59
+   "streak": 60
   },
   "Vertex Pharmaceuticals": {
    "reason": "https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/Vertex_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-17T22:46:19.844306+00:00",
-   "streak": 3
+   "streak": 4
   }
  },
  "failures": {
@@ -1252,6 +1252,14 @@
    "location": "US - Gaithersburg - MD",
    "skipped": "undergrad-only",
    "title": "US Medical Affairs, Process & Operations Intern"
+  },
+  "10315c065d1f49baa80a607ad65fdc52796d48c8": {
+   "company": "BioMarin",
+   "first_seen": "2026-12-18T13:48:28.260662+00:00",
+   "location": "San Rafael, United States",
+   "match": "program",
+   "title": "Intern, Regulatory Affairs",
+   "url": "https://www.biomarin.com/job/intern-regulatory-affairs/"
   },
   "10778d6e3588b7084acfa4a53f02cc5364fe2de9": {
    "company": "Bristol Myers Squibb",
@@ -12858,6 +12866,14 @@
    "first_seen": "2026-07-15T06:28:41.532995+00:00",
    "location": "Sant Cugat del Vall\u00e8s",
    "title": "Logistics & Site Operations Intern (On en Roche Graduate Program)"
+  },
+  "acd97152036e5b2e5cfda9da7ba9164c80e2d729": {
+   "company": "BioMarin",
+   "first_seen": "2026-12-18T13:48:28.260662+00:00",
+   "location": "San Rafael, United States",
+   "match": "program",
+   "title": "Intern, Financial Planning & Analysis",
+   "url": "https://www.biomarin.com/job/intern-financial-planning-analysis/"
   },
   "acdab605136c426c5e6b29ed194ede7ea060f25d": {
    "company": "Tempus AI",

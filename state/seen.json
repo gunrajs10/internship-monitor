@@ -3,107 +3,107 @@
   "Agilent Technologies": {
    "reason": "https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-09T00:03:24.934004+00:00",
-   "streak": 50
+   "streak": 51
   },
   "Amgen": {
    "reason": "https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 130
+   "streak": 131
   },
   "AstraZeneca": {
    "reason": "https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 130
+   "streak": 131
   },
   "Biogen": {
    "reason": "https://biibhr.wd3.myworkdayjobs.com/wday/cxs/biibhr/external/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 130
+   "streak": 131
   },
   "Bristol Myers Squibb": {
    "reason": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 54
+   "streak": 55
   },
   "GSK": {
    "reason": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-20T04:52:06.934503+00:00",
-   "streak": 12
+   "streak": 13
   },
   "Genentech": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/ROG-A2O-GENE/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 130
+   "streak": 131
   },
   "Gilead Sciences": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 130
+   "streak": 131
   },
   "Illumina": {
    "reason": "https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-20T04:52:06.934503+00:00",
-   "streak": 12
+   "streak": 13
   },
   "Kite Pharma": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/kitepharmacareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 130
+   "streak": 131
   },
   "Labcorp": {
    "reason": "https://careers.labcorp.com/widgets failed after 3 attempts: HTTP 404",
    "since": "2026-11-12T17:33:04.510498+00:00",
-   "streak": 147
+   "streak": 148
   },
   "Medpace": {
    "reason": "https://careers.medpace.com/api/jobs?keyword=intern&limit=100&page=1 failed after 3 attempts: ConnectTimeout",
    "since": "2026-12-17T18:58:42.320779+00:00",
-   "streak": 26
+   "streak": 27
   },
   "Moderna": {
    "reason": "https://modernatx.wd1.myworkdayjobs.com/wday/cxs/modernatx/M_tx/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 130
+   "streak": 131
   },
   "Neurocrine Biosciences": {
    "reason": "https://neurocrine.wd5.myworkdayjobs.com/wday/cxs/neurocrine/NeurocrineCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 130
+   "streak": 131
   },
   "Novartis": {
    "reason": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 130
+   "streak": 131
   },
   "Pfizer": {
    "reason": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 54
+   "streak": 55
   },
   "Regeneron": {
    "reason": "https://regeneron.wd1.myworkdayjobs.com/wday/cxs/regeneron/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 130
+   "streak": 131
   },
   "Roche": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 130
+   "streak": 131
   },
   "Sanofi": {
    "reason": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 130
+   "streak": 131
   },
   "Tempus AI": {
    "reason": "https://tempus.wd5.myworkdayjobs.com/wday/cxs/tempus/Tempus_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-28T17:29:43.017235+00:00",
-   "streak": 81
+   "streak": 82
   },
   "Vertex Pharmaceuticals": {
    "reason": "https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/Vertex_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-19T18:21:24.519267+00:00",
-   "streak": 15
+   "streak": 16
   }
  },
  "failures": {
@@ -4536,6 +4536,14 @@
    "title": "2027 Spring Intern - Pharma Technical Development - Device Development",
    "url": "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Spring-Intern---Pharma-Technical-Development---Device-Development_202608-122134"
   },
+  "3bfe7966f5d65c1ba8d6b3bbaa904d79225f317c": {
+   "company": "Johnson & Johnson",
+   "first_seen": "2026-12-22T16:42:01.292663+00:00",
+   "location": "Malvern",
+   "match": "early-stage",
+   "title": "Finance Manager, Malvern Operations",
+   "url": "https://www.careers.jnj.com/en/jobs/r-117485/finance-manager-malvern-operations/"
+  },
   "3bfef55acfc0798004d681d409584557921d6e4a": {
    "company": "Moderna",
    "first_seen": "2026-10-08T19:54:57.140070+00:00",
@@ -8039,6 +8047,14 @@
    "title": "Intern, Data Management Science",
    "url": "https://www.biomarin.com/job/intern-data-management-science/"
   },
+  "6a389283e80ffaa695acfaada8511d054ee1f5e3": {
+   "company": "Takeda",
+   "first_seen": "2026-12-22T16:42:01.292663+00:00",
+   "location": "Libertyville, IL",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Business Excellence Intern",
+   "url": "https://jobs.takeda.com/job/libertyville/2027-summer-internship-program-business-excellence-intern/1113/104917061392"
+  },
   "6a5c9e1dda068670309adc14679288e5f7c5705d": {
    "company": "Biogen",
    "first_seen": "2026-08-24T10:01:45.572624+00:00",
@@ -9802,6 +9818,14 @@
    "match": "early-stage",
    "title": "Research Product Manager III",
    "url": "https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/Chicago/Research-Product-Manager-III_JR202601019"
+  },
+  "8324db79daaef152e149ee9551f893f7c3dbb736": {
+   "company": "Takeda",
+   "first_seen": "2026-12-22T16:42:01.292663+00:00",
+   "location": "Brooklyn Park, MN",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Operational Technology and Computerized Systems Engineering Validation Intern",
+   "url": "https://jobs.takeda.com/job/brooklyn-park/2027-summer-internship-program-operational-technology-and-computerized-systems-engineering-validati/1113/104917064544"
   },
   "835538a82614a0094939a2518a008ed94840320e": {
    "company": "GSK",
@@ -14558,6 +14582,14 @@
    "title": "Packaging/Labeling Technician II (12hr days or 12hr nights, 2-2-3 rotation)",
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Greenville-North-Carolina-USA/Packaging-Labeling-Technician-II--12hr-days-or-12hr-nights--2-2-3-rotation-_R-01355096/apply"
   },
+  "c07062136d7b4701751c46040ad39b91fcced052": {
+   "company": "Takeda",
+   "first_seen": "2026-12-22T16:42:01.292663+00:00",
+   "location": "Brooklyn Park, MN",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Quality Control Analytical Intern",
+   "url": "https://jobs.takeda.com/job/brooklyn-park/2027-summer-internship-program-quality-control-analytical-intern/1113/104917061280"
+  },
   "c07e5feb7db235802e5b5dc1e2ce56c28c85ce70": {
    "company": "Genentech",
    "first_seen": "2026-07-31T23:40:13.770393+00:00",
@@ -15095,6 +15127,14 @@
    "match": "program",
    "title": "Sr. Operations Data Analytics Intern",
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Logan-Utah-USA/Sr-Operations-Data-Analytics-Intern_R-01366619/apply"
+  },
+  "c916a0f06e4226ef81d4d9cafe678ffadd075b7b": {
+   "company": "Takeda",
+   "first_seen": "2026-12-22T16:42:01.292663+00:00",
+   "location": "Lexington, MA",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Enterprise Learning and Training Intern",
+   "url": "https://jobs.takeda.com/job/lexington/2027-summer-internship-program-enterprise-learning-and-training-intern/1113/104917061328"
   },
   "c9607240d22fb33af00e37d2ed1739811c9851d3": {
    "company": "Thermo Fisher Scientific",
@@ -15687,6 +15727,14 @@
    "match": "program",
    "title": "2027 Future Talent Program \u2013 Discovery Immunology \u2013 Intern",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Discovery-Immunology---Intern_R413146/apply"
+  },
+  "d1b179da5cf829f61f8daa2ed4c98ac637cb559a": {
+   "company": "Takeda",
+   "first_seen": "2026-12-22T16:42:01.292663+00:00",
+   "location": "Brooklyn Park, MN",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Manufacturing Training and Development Intern",
+   "url": "https://jobs.takeda.com/job/brooklyn-park/2027-summer-internship-program-manufacturing-training-and-development-intern/1113/104917061312"
   },
   "d1c1e74ce455d13263bcb215a396cd136ecc56c8": {
    "company": "Johnson & Johnson",
@@ -18733,6 +18781,14 @@
    "match": "program",
    "title": "Laboratory Automation Systems Intern",
    "url": "https://www.careers.jnj.com/en/jobs/r-103027/laboratory-automation-systems-intern/"
+  },
+  "fb7993938c023058f863faab28d37d7af71a3931": {
+   "company": "Takeda",
+   "first_seen": "2026-12-22T16:42:01.292663+00:00",
+   "location": "Lexington, MA",
+   "match": "program",
+   "title": "2027 Summer Internship Program: Quality Control Training Specialist - Digital Learning Roadmap Intern",
+   "url": "https://jobs.takeda.com/job/lexington/2027-summer-internship-program-quality-control-training-specialist-digital-learning-roadmap-intern/1113/104917064896"
   },
   "fb934ad33b3f9edd1b20f3e4968fab907317a8d6": {
    "company": "Johnson & Johnson",

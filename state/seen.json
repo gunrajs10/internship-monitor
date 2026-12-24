@@ -3,107 +3,92 @@
   "Agilent Technologies": {
    "reason": "https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-09T00:03:24.934004+00:00",
-   "streak": 58
+   "streak": 59
   },
   "Amgen": {
    "reason": "https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 138
+   "streak": 139
   },
   "AstraZeneca": {
    "reason": "https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 138
+   "streak": 139
   },
   "Biogen": {
    "reason": "https://biibhr.wd3.myworkdayjobs.com/wday/cxs/biibhr/external/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 138
+   "streak": 139
   },
   "Bristol Myers Squibb": {
    "reason": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 62
-  },
-  "GSK": {
-   "reason": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs failed after 3 attempts: HTTP 429",
-   "since": "2026-12-20T04:52:06.934503+00:00",
-   "streak": 20
+   "streak": 63
   },
   "Genentech": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/ROG-A2O-GENE/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 138
+   "streak": 139
   },
   "Gilead Sciences": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 138
+   "streak": 139
   },
   "Illumina": {
    "reason": "https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-20T04:52:06.934503+00:00",
-   "streak": 20
+   "streak": 21
   },
   "Kite Pharma": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/kitepharmacareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 138
+   "streak": 139
   },
   "Labcorp": {
    "reason": "https://careers.labcorp.com/widgets failed after 3 attempts: HTTP 404",
    "since": "2026-11-12T17:33:04.510498+00:00",
-   "streak": 155
+   "streak": 156
   },
   "Medpace": {
    "reason": "https://careers.medpace.com/api/jobs?keyword=intern&limit=100&page=1 failed after 3 attempts: ConnectTimeout",
    "since": "2026-12-17T18:58:42.320779+00:00",
-   "streak": 34
-  },
-  "Moderna": {
-   "reason": "https://modernatx.wd1.myworkdayjobs.com/wday/cxs/modernatx/M_tx/jobs failed after 3 attempts: HTTP 429",
-   "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 138
+   "streak": 35
   },
   "Neurocrine Biosciences": {
    "reason": "https://neurocrine.wd5.myworkdayjobs.com/wday/cxs/neurocrine/NeurocrineCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 138
+   "streak": 139
   },
   "Novartis": {
    "reason": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 138
+   "streak": 139
   },
   "Pfizer": {
    "reason": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 62
+   "streak": 63
   },
   "Regeneron": {
    "reason": "https://regeneron.wd1.myworkdayjobs.com/wday/cxs/regeneron/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 138
+   "streak": 139
   },
   "Roche": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 138
+   "streak": 139
   },
   "Sanofi": {
    "reason": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 138
+   "streak": 139
   },
   "Tempus AI": {
    "reason": "https://tempus.wd5.myworkdayjobs.com/wday/cxs/tempus/Tempus_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-28T17:29:43.017235+00:00",
-   "streak": 89
-  },
-  "Vertex Pharmaceuticals": {
-   "reason": "https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/Vertex_Careers/jobs failed after 3 attempts: HTTP 429",
-   "since": "2026-12-23T00:44:55.924026+00:00",
-   "streak": 6
+   "streak": 90
   }
  },
  "failures": {
@@ -583,6 +568,14 @@
    "match": "program",
    "title": "Spring 2027 Co-Op, General Ledger Accounting",
    "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Boston-MA/Spring-2027-Co-Op--General-Ledger-Accounting_REQ-31429-1"
+  },
+  "049a5e7faa3c3292698cb5066969b9f816407f9e": {
+   "company": "Moderna",
+   "first_seen": "2026-12-24T06:02:58.259114+00:00",
+   "location": "",
+   "match": "program",
+   "title": "2027 Intern, Global Safety Epidemiology, Infectious Rare Disease",
+   "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Global-Safety-Epidemiology--Infectious-Rare-Disease_R20390"
   },
   "04c9d851faea1fa3843dbc901e871e6ca2d25338": {
    "company": "Lonza",
@@ -2225,6 +2218,14 @@
    "location": "",
    "skipped": "undergrad-only",
    "title": "Intern, Biobanking"
+  },
+  "1cf2273a6b9c2f6f58f31486965c1c8887cd4b0b": {
+   "company": "Moderna",
+   "first_seen": "2026-12-24T06:02:58.259114+00:00",
+   "location": "",
+   "match": "program",
+   "title": "2027 Intern, Commercial Communications",
+   "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Toronto---Canada/XMLNAME-2027-Intern--Commercial-Communications_R20426"
   },
   "1d0942bece69024daaa7b8ef0ff9555558466e93": {
    "company": "Takeda",
@@ -11294,6 +11295,14 @@
    "title": "Sr. Market Access Marketing Manager",
    "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Sr-Market-Access-Marketing-Manager_R6905-1"
   },
+  "983f9180a7f8df45b3893d1471fce6060b2940c3": {
+   "company": "GSK",
+   "first_seen": "2026-12-24T06:02:58.259114+00:00",
+   "location": "Durham Blackwell Street",
+   "match": "early-stage",
+   "title": "Manager, Market Access, Contract Analytics",
+   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Durham-Blackwell-Street/Manager--Market-Access--Contract-Analytics_453690"
+  },
   "9844fb6a90ec09644b62fe8761c27aef3021e862": {
    "company": "Amgen",
    "first_seen": "2026-10-29T14:14:10.296200+00:00",
@@ -11698,6 +11707,14 @@
    "title": "Spring Co-Op 2027, Exploratory Chemistry",
    "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Boston-MA/Vertex-Spring-Co-Op-2027--Exploratory-Chemistry_REQ-30510-1"
   },
+  "9d0092108b124dcc89e3af3effe622ad0f16c409": {
+   "company": "GSK",
+   "first_seen": "2026-12-24T06:02:58.259114+00:00",
+   "location": "2 Locations",
+   "match": "early-stage",
+   "title": "Forecasting & Insights Specialist",
+   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Mississauga-Milverton-Drive/Forecasting---Insights-Specialist_452707-1"
+  },
   "9d1297621c9ca07546a835fa5bc0838b4a3f2232": {
    "company": "Vertex Pharmaceuticals",
    "first_seen": "2026-10-08T16:26:31.063727+00:00",
@@ -11969,6 +11986,13 @@
    "match": "early-stage",
    "title": "FoDM - Marketing Compliance Manager",
    "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Indianapolis/FoDM---Marketing-Compliance-Manager_202610-126427-2"
+  },
+  "a101801721377f91dd0f020b02bc80b71efbf829": {
+   "company": "Moderna",
+   "first_seen": "2026-12-24T06:02:58.259114+00:00",
+   "location": "",
+   "skipped": "undergrad-only",
+   "title": "2027 Intern, TMF Systems & Operations"
   },
   "a11f974bc305153cb3cf82a2fa67206c96d93b07": {
    "company": "Johnson & Johnson",
@@ -13406,6 +13430,14 @@
    "match": "program",
    "title": "2027 Future Talent Program \u2013Retinal and Vascular Biology - Co-Op",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program--Retinal-and-Vascular-Biology---Co-Op_R412317/apply"
+  },
+  "b1abec5686ddd0fa324d5fa26ea6594339c33433": {
+   "company": "Moderna",
+   "first_seen": "2026-12-24T06:02:58.259114+00:00",
+   "location": "",
+   "match": "program",
+   "title": "2027 Co-Op, Technical Development",
+   "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Norwood-Massachusetts/XMLNAME-2027-Co-Op--Technical-Development_R20404"
   },
   "b1b02a2ba7754f3ce7593dd6eee94e5e640c1acc": {
    "company": "Sanofi",
@@ -16526,6 +16558,14 @@
    "title": "2027 Summer Intern - Translational Safety (Computational Toxicology)",
    "url": "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Safety--Computational-Toxicology-_202610-127395"
   },
+  "da9a405ebb24e0e6d512bd4eb7ad88db0998a379": {
+   "company": "Moderna",
+   "first_seen": "2026-12-24T06:02:58.259114+00:00",
+   "location": "",
+   "match": "program",
+   "title": "Intern, Regulatory Affairs",
+   "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Toronto---Canada/Intern--Regulatory-Affairs_R19946"
+  },
   "dac0bc8ada5d39a689b8c2dc96b6cc071cc2b353": {
    "company": "AstraZeneca",
    "first_seen": "2026-11-11T17:04:48.376014+00:00",
@@ -18812,6 +18852,14 @@
    "match": "program",
    "title": "2027 Future Talent Program \u2013 Discovery Immunology \u2013 Co-op (Cambridge, MA)",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Discovery-Immunology---Co-op--Cambridge--MA-_R416226/apply"
+  },
+  "fa9dc11c962bba9b8d8831c4bdb17e1e6a413b1e": {
+   "company": "GSK",
+   "first_seen": "2026-12-24T06:02:58.259114+00:00",
+   "location": "2 Locations",
+   "match": "early-stage",
+   "title": "Specialty Access & Reimbursement Manager (SARM) - Columbus /Toledo",
+   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/USA---Ohio---Toledo/Specialty-Access---Reimbursement-Manager--SARM----Columbus--Toledo_454042"
   },
   "fadb725d08046173c1d9461045fd453df24b5399": {
    "company": "Merck",

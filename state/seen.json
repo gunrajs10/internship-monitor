@@ -3,102 +3,112 @@
   "Agilent Technologies": {
    "reason": "https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-09T00:03:24.934004+00:00",
-   "streak": 70
+   "streak": 71
   },
   "Amgen": {
-   "reason": "https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs failed after Chrome-impersonation fallback: HTTP 200 but non-JSON via curl_cffi/chrome",
+   "reason": "https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 150
+   "streak": 151
   },
   "AstraZeneca": {
    "reason": "https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 150
+   "streak": 151
+  },
+  "BioMarin": {
+   "reason": "https://www.biomarin.com/careers/jobs/ failed after Chrome-impersonation fallback via curl_cffi/chrome: HTTP 403",
+   "since": "2026-12-26T14:09:25.086912+00:00",
+   "streak": 1
   },
   "Biogen": {
    "reason": "https://biibhr.wd3.myworkdayjobs.com/wday/cxs/biibhr/external/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 150
+   "streak": 151
   },
   "Bristol Myers Squibb": {
-   "reason": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs failed after Chrome-impersonation fallback: HTTP 200 but non-JSON via curl_cffi/chrome",
+   "reason": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 74
+   "streak": 75
   },
   "GSK": {
-   "reason": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs failed after Chrome-impersonation fallback: HTTP 200 but non-JSON via curl_cffi/chrome",
+   "reason": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-24T07:22:58.110175+00:00",
-   "streak": 11
+   "streak": 12
   },
   "Genentech": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/ROG-A2O-GENE/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 150
+   "streak": 151
   },
   "Gilead Sciences": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 150
+   "streak": 151
   },
   "Illumina": {
    "reason": "https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-20T04:52:06.934503+00:00",
-   "streak": 32
+   "streak": 33
   },
   "Kite Pharma": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/kitepharmacareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 150
+   "streak": 151
   },
   "Labcorp": {
    "reason": "https://careers.labcorp.com/widgets failed after 3 attempts: HTTP 404",
    "since": "2026-11-12T17:33:04.510498+00:00",
-   "streak": 167
+   "streak": 168
   },
   "Medpace": {
    "reason": "https://careers.medpace.com/api/jobs?keyword=intern&limit=100&page=1 failed after 3 attempts: ConnectTimeout",
    "since": "2026-12-17T18:58:42.320779+00:00",
-   "streak": 46
+   "streak": 47
   },
   "Moderna": {
    "reason": "https://modernatx.wd1.myworkdayjobs.com/wday/cxs/modernatx/M_tx/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-24T07:22:58.110175+00:00",
-   "streak": 11
+   "streak": 12
   },
   "Neurocrine Biosciences": {
    "reason": "https://neurocrine.wd5.myworkdayjobs.com/wday/cxs/neurocrine/NeurocrineCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 150
+   "streak": 151
   },
   "Novartis": {
-   "reason": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed after Chrome-impersonation fallback: HTTP 200 but non-JSON via curl_cffi/chrome",
+   "reason": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 150
+   "streak": 151
   },
   "Pfizer": {
-   "reason": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs failed after Chrome-impersonation fallback: HTTP 200 but non-JSON via curl_cffi/chrome",
+   "reason": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 74
+   "streak": 75
   },
   "Regeneron": {
    "reason": "https://regeneron.wd1.myworkdayjobs.com/wday/cxs/regeneron/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 150
+   "streak": 151
   },
   "Roche": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 150
+   "streak": 151
   },
   "Sanofi": {
    "reason": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 150
+   "streak": 151
   },
   "Tempus AI": {
    "reason": "https://tempus.wd5.myworkdayjobs.com/wday/cxs/tempus/Tempus_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-28T17:29:43.017235+00:00",
-   "streak": 101
+   "streak": 102
+  },
+  "Vertex Pharmaceuticals": {
+   "reason": "https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/Vertex_Careers/jobs failed after 3 attempts: HTTP 429",
+   "since": "2026-12-26T14:09:25.086912+00:00",
+   "streak": 1
   }
  },
  "failures": {
@@ -149,7 +159,7 @@
   "9f1e361efdda386d55e472f64f465575d99c635b": "2026-12-25T16:31:15.181397+00:00",
   "b77c2cf6c3e69beb97f671242bd9c377bf7c6e67": "2026-12-25T23:34:22.066959+00:00",
   "b9224a20eb51923648a90b5274d73faea3485bcd": "2026-08-29T14:26:53.676108+00:00",
-  "b9cd41993498134af97e75812da9a2c4421d6a3d": "2026-12-25T05:52:29.146503+00:00",
+  "b9cd41993498134af97e75812da9a2c4421d6a3d": "2026-12-26T14:09:25.086912+00:00",
   "bd19904263163618755f3cdc38cb3521205a9e00": "2026-08-30T18:03:12.080535+00:00",
   "c78195205147bee8ea18db17d4985b1f1c6d2436": "2026-07-15T06:28:41.532995+00:00",
   "d00b02a4f2a16f72a103d434ac797e4f5ee7f037": "2026-12-25T16:31:15.181397+00:00",
@@ -208,6 +218,7 @@
   },
   "00bcf5d7eba2ac5205a19d49ccbd605944fdbf30": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-10-13T20:14:09.935653+00:00",
    "location": "Horsham / Spring House",
    "match": "program",
@@ -278,6 +289,7 @@
   },
   "017bbf91db3c7ebd91816c9c4d2e3804b8a7d44b": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-10-09T19:31:26.167120+00:00",
    "location": "Malvern / Spring House",
    "match": "program",
@@ -318,6 +330,7 @@
   },
   "01e43483363f2103133f9f743a32e861cf9557c5": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-12-16T21:41:37.145958+00:00",
    "location": "Los Angeles",
    "match": "early-stage",
@@ -380,6 +393,7 @@
   },
   "030ee8ed9a7bc73a74ef7df93f6a89306b664bd9": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-09-01T12:33:13.420338+00:00",
    "location": "New Brunswick / Raritan / Titusville / Horsham / Spring House",
    "match": "program",
@@ -404,6 +418,7 @@
   },
   "034c22121ec12a518170465e270cde7c9884839d": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-08-19T13:55:48.562904+00:00",
    "location": "Raritan / Cincinnati",
    "match": "early-stage",
@@ -412,6 +427,7 @@
   },
   "034ec6a80a04454b42f80fa8570830bfcc40848b": {
    "company": "Takeda",
+   "expired": true,
    "first_seen": "2026-11-24T01:38:12.547272+00:00",
    "location": "Boston, MA",
    "match": "program",
@@ -428,6 +444,7 @@
   },
   "035e92d2553b6818589a9a3f3475deda1375e06e": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-09-04T19:51:03.311678+00:00",
    "location": "Cincinnati / Dayton",
    "match": "early-stage",
@@ -452,6 +469,7 @@
   },
   "0397a51ee9ceb9d5fd4967ec170a53a39046ec2f": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-09-03T23:15:26.998010+00:00",
    "location": "Raritan",
    "match": "program",
@@ -634,6 +652,7 @@
   },
   "059fc21b75e1d9e647d78d928424e8448857a5c0": {
    "company": "Takeda",
+   "expired": true,
    "first_seen": "2026-12-09T11:58:23.369539+00:00",
    "location": "Boston, MA",
    "match": "program",
@@ -650,6 +669,7 @@
   },
   "05c542248d37f7fafe1fb2c9bbb3568a0aa46064": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-10-15T17:45:27.204237+00:00",
    "location": "Spring House",
    "match": "program",
@@ -666,6 +686,7 @@
   },
   "068651f2cfd3847ad22abd4e111364bb9c30df91": {
    "company": "AbbVie",
+   "expired": true,
    "first_seen": "2026-07-28T21:45:15.519623+00:00",
    "location": "Mettawa, IL",
    "match": "early-stage",
@@ -682,6 +703,7 @@
   },
   "06e1b28dc2264958c551094a9d6c7059fd5e7f78": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-10-19T04:34:31.349684+00:00",
    "location": "Cincinnati",
    "match": "program",
@@ -698,6 +720,7 @@
   },
   "07035bce4fce91bfcc9b0b3a77a47daa9719e4fe": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-10-15T17:45:27.204237+00:00",
    "location": "New Brunswick",
    "match": "program",
@@ -758,6 +781,7 @@
   },
   "07b806acb3494ce936159e26d629b7abdec18df1": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-12-02T12:25:35.303744+00:00",
    "location": "Horsham",
    "match": "early-stage",
@@ -782,6 +806,7 @@
   },
   "08105bfbb7455c827bc8f718208b1988e91528d7": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-10-22T17:57:33.448577+00:00",
    "location": "Raynham / West Palm Beach / West Chester",
    "match": "early-stage",
@@ -806,6 +831,7 @@
   },
   "08572a79922a5dc6c4ba972412e2e38eadb9dc34": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-09-02T23:17:47.381402+00:00",
    "location": "New Brunswick / Tampa",
    "match": "early-stage",
@@ -929,6 +955,7 @@
   },
   "0a37c7025b7b1c6a605aa2264be1efffa601e475": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-09-21T04:53:30.156216+00:00",
    "location": "Oklahoma City / Tulsa / Amarillo / Fort Worth",
    "match": "early-stage",
@@ -945,6 +972,7 @@
   },
   "0aa56e28ce8562484473242a33891ee2b21ad90c": {
    "company": "AbbVie",
+   "expired": true,
    "first_seen": "2026-08-18T17:40:16.673712+00:00",
    "location": "Mettawa, IL",
    "match": "early-stage",
@@ -969,6 +997,7 @@
   },
   "0afde93e91e7f86dcc6a7e92562d3301dde7ffa1": {
    "company": "Takeda",
+   "expired": true,
    "first_seen": "2026-12-08T03:29:13.606121+00:00",
    "location": "Cambridge, MA",
    "match": "program",
@@ -1047,6 +1076,7 @@
   },
   "0c566870fc73d79d26a5c56496e420e7a702d70d": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-10-02T13:49:38.683079+00:00",
    "location": "Raritan",
    "match": "program",
@@ -1087,6 +1117,7 @@
   },
   "0cecf43a6c98cc2b684bbb6a754c3ace5f455e26": {
    "company": "AbbVie",
+   "expired": true,
    "first_seen": "2026-08-14T19:11:21.341423+00:00",
    "location": "North Chicago, IL",
    "match": "early-stage",
@@ -1321,6 +1352,7 @@
   },
   "109941ac381b744794313e49224e34d623bafa57": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-11-24T21:08:51.709903+00:00",
    "location": "West Chester",
    "match": "early-stage",
@@ -1399,6 +1431,7 @@
   },
   "11dd361872e7a222fd7cf3708ab5d4eb1585423d": {
    "company": "AbbVie",
+   "expired": true,
    "first_seen": "2026-10-16T21:03:03.175785+00:00",
    "location": "Worcester, MA",
    "match": "program",
@@ -1455,6 +1488,7 @@
   },
   "125fc3c0fddf69dff5f39974f4f7339db58acc10": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-09-21T19:24:12.382247+00:00",
    "location": "Raritan / Santa Clara / Irvine / Jacksonville / Danvers / Cincinnati",
    "match": "program",
@@ -1487,6 +1521,7 @@
   },
   "127247a511116ee75de7a7590e0a21cae78c0159": {
    "company": "Takeda",
+   "expired": true,
    "first_seen": "2026-11-24T10:53:17.790108+00:00",
    "location": "Boston, MA",
    "match": "program",
@@ -1495,6 +1530,7 @@
   },
   "1296616daa589a34e2f2e97c2f7e916b1614ce1d": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-08-26T15:05:24.114607+00:00",
    "location": "Raritan / Cincinnati",
    "match": "early-stage",
@@ -1503,6 +1539,7 @@
   },
   "12983d5db6aa599fadce6c44c008ee9f3fde0893": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-09-01T23:16:57.518275+00:00",
    "location": "Raritan",
    "match": "program",
@@ -1527,6 +1564,7 @@
   },
   "12ceefd4220f98bec912911111c8883f53db14d0": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-10-21T18:35:01.336543+00:00",
    "location": "Titusville",
    "match": "program",
@@ -1559,6 +1597,7 @@
   },
   "133d8e1978c402fe89f308cf96ff11bc79e325eb": {
    "company": "AbbVie",
+   "expired": true,
    "first_seen": "2026-07-28T21:45:15.519623+00:00",
    "location": "Mettawa, IL",
    "match": "early-stage",
@@ -1584,6 +1623,7 @@
   },
   "13a6f1c388625f23e562f226f095bf901e2b14a9": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-09-29T19:23:37.091289+00:00",
    "location": "Raritan",
    "match": "program",
@@ -1625,6 +1665,7 @@
   },
   "1414859a759623eb302881886656df351fc8a2f5": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-10-05T21:28:12.148196+00:00",
    "location": "Spring House",
    "match": "program",
@@ -1705,6 +1746,7 @@
   },
   "153cda7b9125690ca339447e41a17d48f5cfae48": {
    "company": "AbbVie",
+   "expired": true,
    "first_seen": "2026-07-28T21:45:15.519623+00:00",
    "location": "Mettawa, IL",
    "match": "early-stage",
@@ -1745,6 +1787,7 @@
   },
   "15b48c0c74aa0f66319548d2050d702a50eb398e": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-11-24T23:27:39.357251+00:00",
    "location": "Raynham / Arizona (Any City) / California (Any City) / Idaho (Any City) / Nevada (Any City) / Remote (Us) / Oregon (Any City) / Washington (Any City)",
    "match": "early-stage",
@@ -1753,6 +1796,7 @@
   },
   "1607f89338a9ac7cfc05f5f52b3608b500ab44d3": {
    "company": "Takeda",
+   "expired": true,
    "first_seen": "2026-12-09T11:58:23.369539+00:00",
    "location": "Lexington, MA",
    "match": "program",
@@ -1801,6 +1845,7 @@
   },
   "1675acf31080d7bb4d85456ed4cd12c46571e011": {
    "company": "Takeda",
+   "expired": true,
    "first_seen": "2026-11-24T10:53:17.790108+00:00",
    "location": "Boston, MA",
    "match": "program",
@@ -1809,6 +1854,7 @@
   },
   "16779c2e00dcecb85eefef390859167d4f434d1b": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-09-28T15:24:03.918037+00:00",
    "location": "Santa Clara / Remote (Us)",
    "match": "early-stage",
@@ -1866,6 +1912,7 @@
   },
   "17b9c18376e1f1a5a260730e3fd9d604f148490e": {
    "company": "AbbVie",
+   "expired": true,
    "first_seen": "2026-07-28T21:45:15.519623+00:00",
    "location": "Austin, TX",
    "match": "early-stage",
@@ -1897,6 +1944,7 @@
   },
   "17eb0d9e4b1d09a9cc801f73b9b11c5b173914fd": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-09-21T19:24:12.382247+00:00",
    "location": "San Francisco / Sacramento / San Jose / Fresno",
    "match": "early-stage",
@@ -1935,6 +1983,7 @@
   },
   "185b8e9442f8da070c03360d2f3d2e62ea4b0733": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-09-21T04:53:30.156216+00:00",
    "location": "Washington / Baltimore / Richmond / Arlington",
    "match": "early-stage",
@@ -1959,6 +2008,7 @@
   },
   "18bcf16b4d2d566e569b7698079f428f3a3263d2": {
    "company": "Johnson & Johnson",
+   "expired": true,
    "first_seen": "2026-10-09T23:28:45.037445+00:00",
    "location": "Malvern",
    "match": "program",

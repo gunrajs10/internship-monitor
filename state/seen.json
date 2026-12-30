@@ -3,107 +3,107 @@
   "Agilent Technologies": {
    "reason": "https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-09T00:03:24.934004+00:00",
-   "streak": 86
+   "streak": 87
   },
   "Amgen": {
    "reason": "https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 166
+   "streak": 167
   },
   "AstraZeneca": {
    "reason": "https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 166
+   "streak": 167
   },
   "Biogen": {
    "reason": "https://biibhr.wd3.myworkdayjobs.com/wday/cxs/biibhr/external/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 166
+   "streak": 167
   },
   "Bristol Myers Squibb": {
    "reason": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 90
+   "streak": 91
   },
   "GSK": {
    "reason": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-24T07:22:58.110175+00:00",
-   "streak": 27
+   "streak": 28
   },
   "Genentech": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/ROG-A2O-GENE/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 166
+   "streak": 167
   },
   "Gilead Sciences": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 166
+   "streak": 167
   },
   "Illumina": {
    "reason": "https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-20T04:52:06.934503+00:00",
-   "streak": 48
+   "streak": 49
   },
   "Kite Pharma": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/kitepharmacareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 166
+   "streak": 167
   },
   "Labcorp": {
    "reason": "https://careers.labcorp.com/widgets failed after 3 attempts: HTTP 404",
    "since": "2026-11-12T17:33:04.510498+00:00",
-   "streak": 183
+   "streak": 184
   },
   "Medpace": {
    "reason": "https://careers.medpace.com/api/jobs?keyword=intern&limit=100&page=1 failed after 3 attempts: ConnectTimeout",
    "since": "2026-12-17T18:58:42.320779+00:00",
-   "streak": 62
+   "streak": 63
   },
   "Moderna": {
    "reason": "https://modernatx.wd1.myworkdayjobs.com/wday/cxs/modernatx/M_tx/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-24T07:22:58.110175+00:00",
-   "streak": 27
+   "streak": 28
   },
   "Neurocrine Biosciences": {
    "reason": "https://neurocrine.wd5.myworkdayjobs.com/wday/cxs/neurocrine/NeurocrineCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 166
+   "streak": 167
   },
   "Novartis": {
    "reason": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 166
+   "streak": 167
   },
   "Pfizer": {
    "reason": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 90
+   "streak": 91
   },
   "Regeneron": {
    "reason": "https://regeneron.wd1.myworkdayjobs.com/wday/cxs/regeneron/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 166
+   "streak": 167
   },
   "Roche": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 166
+   "streak": 167
   },
   "Sanofi": {
    "reason": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 166
+   "streak": 167
   },
   "Tempus AI": {
    "reason": "https://tempus.wd5.myworkdayjobs.com/wday/cxs/tempus/Tempus_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-28T17:29:43.017235+00:00",
-   "streak": 117
+   "streak": 118
   },
   "Vertex Pharmaceuticals": {
    "reason": "https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/Vertex_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-26T14:09:25.086912+00:00",
-   "streak": 16
+   "streak": 17
   }
  },
  "failures": {
@@ -4512,6 +4512,14 @@
    "match": "early-stage",
    "title": "Field Reimbursement Manager - Respiratory  -  Sioux Falls, SD",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US/Field-Reimbursement-Manager---Respiratory-----Sioux-Falls--SD_R-262157"
+  },
+  "39da17a695466e1fe076d45c598ad8bb3781ff45": {
+   "company": "Johnson & Johnson",
+   "first_seen": "2026-12-30T01:51:10.545516+00:00",
+   "location": "Boston",
+   "match": "early-stage",
+   "title": "Field Reimbursement Manager, Dermatology - (Boston South) - Patient Engagement & Customer Solution (PECS)",
+   "url": "https://www.careers.jnj.com/en/jobs/r-116957/field-reimbursement-manager-dermatology-boston-south-patient-engagement-customer-solution-pecs/"
   },
   "3a28f3976b5c259ae287e1a13115a452e8922660": {
    "company": "Merck",
@@ -9377,6 +9385,14 @@
    "match": "early-stage",
    "title": "UPLIZNA gMG Medical Marketing, Manager",
    "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---Pennsylvania---Philadelphia/UPLIZNA-gMG-Medical-Marketing--Manager_R-252082-1"
+  },
+  "78789f515a28c22836159b93af1a2b80d4c3ea3c": {
+   "company": "Thermo Fisher Scientific",
+   "first_seen": "2026-12-30T01:51:10.545516+00:00",
+   "location": "Greenville, North Carolina, United States of America",
+   "match": "program",
+   "title": "Operator I, Mfg (12hr days, or 12hr nights, 2-2-3 rotation)",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Greenville-North-Carolina-USA/Operator-I--Mfg--12hr-days--or-12hr-nights--2-2-3-rotation-_R-01380694/apply"
   },
   "78871dbe623c1846509ad14907316c88d0137402": {
    "company": "AbbVie",

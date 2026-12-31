@@ -3,107 +3,102 @@
   "Agilent Technologies": {
    "reason": "https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-09T00:03:24.934004+00:00",
-   "streak": 91
+   "streak": 92
   },
   "Amgen": {
    "reason": "https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 171
+   "streak": 172
   },
   "AstraZeneca": {
    "reason": "https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 171
+   "streak": 172
   },
   "Biogen": {
    "reason": "https://biibhr.wd3.myworkdayjobs.com/wday/cxs/biibhr/external/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 171
+   "streak": 172
   },
   "Bristol Myers Squibb": {
    "reason": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 95
+   "streak": 96
   },
   "GSK": {
    "reason": "https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-24T07:22:58.110175+00:00",
-   "streak": 32
+   "streak": 33
   },
   "Genentech": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/ROG-A2O-GENE/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 171
+   "streak": 172
   },
   "Gilead Sciences": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 171
+   "streak": 172
   },
   "Illumina": {
    "reason": "https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-20T04:52:06.934503+00:00",
-   "streak": 53
+   "streak": 54
   },
   "Kite Pharma": {
    "reason": "https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/kitepharmacareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-30T19:31:10.747363+00:00",
-   "streak": 3
+   "streak": 4
   },
   "Labcorp": {
    "reason": "https://careers.labcorp.com/widgets failed after 3 attempts: HTTP 404",
    "since": "2026-11-12T17:33:04.510498+00:00",
-   "streak": 188
+   "streak": 189
   },
   "Medpace": {
    "reason": "https://careers.medpace.com/api/jobs?keyword=intern&limit=100&page=1 failed after 3 attempts: ConnectTimeout",
    "since": "2026-12-17T18:58:42.320779+00:00",
-   "streak": 67
+   "streak": 68
   },
   "Moderna": {
    "reason": "https://modernatx.wd1.myworkdayjobs.com/wday/cxs/modernatx/M_tx/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-24T07:22:58.110175+00:00",
-   "streak": 32
-  },
-  "Neurocrine Biosciences": {
-   "reason": "https://neurocrine.wd5.myworkdayjobs.com/wday/cxs/neurocrine/NeurocrineCareers/jobs failed after 3 attempts: HTTP 429",
-   "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 171
+   "streak": 33
   },
   "Novartis": {
    "reason": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 171
+   "streak": 172
   },
   "Pfizer": {
    "reason": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-07T09:47:16.456377+00:00",
-   "streak": 95
+   "streak": 96
   },
   "Regeneron": {
    "reason": "https://regeneron.wd1.myworkdayjobs.com/wday/cxs/regeneron/Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 171
+   "streak": 172
   },
   "Roche": {
    "reason": "https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 171
+   "streak": 172
   },
   "Sanofi": {
    "reason": "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-16T07:56:58.003125+00:00",
-   "streak": 171
+   "streak": 172
   },
   "Tempus AI": {
    "reason": "https://tempus.wd5.myworkdayjobs.com/wday/cxs/tempus/Tempus_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-11-28T17:29:43.017235+00:00",
-   "streak": 122
+   "streak": 123
   },
   "Vertex Pharmaceuticals": {
    "reason": "https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/Vertex_Careers/jobs failed after 3 attempts: HTTP 429",
    "since": "2026-12-26T14:09:25.086912+00:00",
-   "streak": 21
+   "streak": 22
   }
  },
  "failures": {
@@ -140,7 +135,7 @@
   "62052cf99c4ee3b1590ae1b6811e38a55afb99b4": "2026-12-31T01:20:04.304575+00:00",
   "6c91fc004c0f264ec7b1f4aaf8f723d1c0e03192": "2026-12-26T07:13:39.451894+00:00",
   "71afc05a31bfec55a667671da61dffcfb01d6946": "2026-07-18T07:06:43.380328+00:00",
-  "73f775150e6ceb2b2c49dfc0e8997d888b84bb0c": "2026-12-30T07:52:24.910569+00:00",
+  "73f775150e6ceb2b2c49dfc0e8997d888b84bb0c": "2026-12-31T07:55:32.010018+00:00",
   "76f608e18a47ce15e057842512b6fdfa51f2d741": "2026-11-23T21:16:19.070797+00:00",
   "800ae8be0ff815d3124bb2bbcdb1a7d7629b4fcc": "2026-08-30T00:42:09.537445+00:00",
   "81d8954712925d83c7999284d664dd6ff37c5a24": "2026-07-18T07:06:43.380328+00:00",
@@ -152,7 +147,7 @@
   "9b2d457e162abd7110b823413ea52dfb7f953755": "2026-07-15T10:16:04.586005+00:00",
   "9cc6f10e0c44a0f3a4a9707f16c35e338bf676f9": "2026-07-18T07:06:43.380328+00:00",
   "9f1e361efdda386d55e472f64f465575d99c635b": "2026-12-31T01:20:04.304575+00:00",
-  "b77c2cf6c3e69beb97f671242bd9c377bf7c6e67": "2026-12-30T07:52:24.910569+00:00",
+  "b77c2cf6c3e69beb97f671242bd9c377bf7c6e67": "2026-12-31T07:55:32.010018+00:00",
   "b9224a20eb51923648a90b5274d73faea3485bcd": "2026-08-29T14:26:53.676108+00:00",
   "b9cd41993498134af97e75812da9a2c4421d6a3d": "2026-12-31T01:20:04.304575+00:00",
   "bd19904263163618755f3cdc38cb3521205a9e00": "2026-08-30T18:03:12.080535+00:00",
@@ -410,6 +405,13 @@
    "match": "program",
    "title": "Intern - PDM - Global External Manufacturing, Packaging Operations",
    "url": "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---California---Foster-City/Intern---PDM---Global-External-Manufacturing--Packaging-Operations_R0054897"
+  },
+  "031f083e8caf24de24963436853e0ebc4ca8c81b": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "skipped": "undergrad-only",
+   "title": "In Vivo Neuroscience Research Intern"
   },
   "034c22121ec12a518170465e270cde7c9884839d": {
    "company": "Johnson & Johnson",
@@ -1252,6 +1254,14 @@
    "title": "Intern - Development - Regulatory Operations",
    "url": "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---California---Foster-City/Intern---Development---Regulatory-Operations_R0054742"
   },
+  "0f723eb1107f0eecee26272778643c7ff878015a": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Clinical Solutions Data Engineering Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597"
+  },
   "0f80c50635f57ef12c7a0b376be2b09552d0ab82": {
    "company": "Bristol Myers Squibb",
    "first_seen": "2026-12-07T03:24:07.704940+00:00",
@@ -1624,6 +1634,14 @@
    "match": "program",
    "title": "Manufacturing Execution Systems Co-op",
    "url": "https://www.careers.jnj.com/en/jobs/r-099373/manufacturing-execution-systems-co-op/"
+  },
+  "13b6104fe00a6d02c24d3f4de3d5b06a0a00c500": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego One Paseo",
+   "match": "program",
+   "title": "Commercial Field Operations Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego-One-Paseo/Commercial-Field-Operations-Intern_R7583"
   },
   "13be2a5764849184e1f717e4645aeaaa6aef7833": {
    "company": "Johnson & Johnson",
@@ -2330,6 +2348,14 @@
    "title": "2027 Summer Internship Program: Global Patient Access Strategy and Operations Intern",
    "url": "https://jobs.takeda.com/job/cambridge/2027-summer-internship-program-global-patient-access-strategy-and-operations-intern/1113/103712645488"
   },
+  "1d6a441d66a1744e77c7819353aeb32cf9dba861": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Materials Science, Pharmaceutical Development Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Materials-Science--Pharmaceutical-Development-Intern_R7572"
+  },
   "1d78dce515eb9bc8eb0c27335c9b666d99e0267e": {
    "company": "Roche",
    "first_seen": "2026-07-15T06:28:41.532995+00:00",
@@ -2375,6 +2401,14 @@
    "match": "early-stage",
    "title": "Associate Supply Chain Planner",
    "url": "https://www.novonordisk.com/careers/find-a-job/job-ad.html?id=347229.en_US"
+  },
+  "1df39089e9484db4bd52de25a254eadf39b50cbb": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Risk-Based Quality Management Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Risk-Based-Quality-Management-Intern_R7569"
   },
   "1e0612760607e90e7e41a2f6d4d8f1ee47e3ed91": {
    "company": "AbbVie",
@@ -2766,6 +2800,14 @@
    "match": "program-desc",
    "title": "Commercial Leadership Development Associate",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Boston---MA/Commercial-Leadership-Development-Associate_R-263977-1"
+  },
+  "22aef9ddf640cedf1fe988e5b6b439e6c1f3275d": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Health Economics and Outcomes Research (HEOR) Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Health-Economics-and-Outcomes-Research--HEOR--Intern_R7566"
   },
   "22eb541c5813bfa09c0b132b9d88307b73994f9f": {
    "company": "AbbVie",
@@ -3433,6 +3475,14 @@
    "title": "Manager, Demand Forecasting - Vaccine",
    "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/USA---Pennsylvania---Philadelphia/Forecasting-Manager-Vaccines_450477"
   },
+  "2b7238a3b90ba1c33da0de72bad99ff8ca3be9fe": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Clinical Operations Vendor Management Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Clinical-Operations-Vendor-Management-Intern_R7567"
+  },
   "2b86e2c3f552763088453912219c725c97ccaf40": {
    "company": "Pfizer",
    "first_seen": "2026-07-28T21:45:15.519623+00:00",
@@ -3628,6 +3678,13 @@
    "match": "program",
    "title": "2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
    "url": "https://careers.abbvie.com/en/job/2027-global-patient-safety-advanced-capabilities-and-ai-acceleration-intern-in-north-chicago-il-jid-36836"
+  },
+  "2e18b0b87e8219828afedb0e30a245b35f731be4": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "skipped": "undergrad-only",
+   "title": "Data Platform Intern"
   },
   "2e26ec851579dbdaac87913b92f18398a0de8de5": {
    "company": "BridgeBio",
@@ -3918,6 +3975,13 @@
    "title": "Senior Product Manager",
    "url": "https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/Chicago/Senior-Product-Manager_JR202600522"
   },
+  "32115a552a4c59239c39a804c96713137fb1cc6f": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US DC Office",
+   "skipped": "undergrad-only",
+   "title": "Government Affairs Intern"
+  },
   "322c2673121c9f71801b19a274d8ef9ce971103b": {
    "company": "Takeda",
    "first_seen": "2026-12-08T03:29:13.606121+00:00",
@@ -4099,6 +4163,14 @@
    "match": "program",
    "title": "MBA Intern - Corporate Affairs",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Wilmington---DE/MBA-Intern---Corporate-Affairs_R-263959"
+  },
+  "33d90caa3fa17f88652e2d95b7705b62b8aa3d31": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Pharmaceutical Development Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Pharmaceutical-Development-Intern_R7571"
   },
   "33e09ff1b6dd15424cf7ee7669752363ec76174b": {
    "company": "Moderna",
@@ -5219,6 +5291,13 @@
    "location": "Budapest",
    "title": "Integrated Support Service Specialist Intern - German speaking"
   },
+  "439e1b6e58ee4ca9adf61e8cc02c680e604a6c17": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "skipped": "undergrad-only",
+   "title": "Preformulation Intern"
+  },
   "43bb3d24a61937c05308c994e6f94dbbd1ba4d2d": {
    "company": "Vertex Pharmaceuticals",
    "first_seen": "2026-10-08T05:57:20.218284+00:00",
@@ -5349,6 +5428,14 @@
    "match": "program",
    "title": "Sr. Co-Op: Research & Development/ Digital (Hillsboro, OR)",
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hillsboro-Oregon-USA/Sr-Co-Op--Research---Development--Digital--Hillsboro--OR-_R-01367232/apply"
+  },
+  "44f9cdfa65d138969be7e02d2bea72e6ccaf7e97": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Statistical Programming and Data Standards Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Statistical-Programming-and-Data-Standards-Intern_R7568"
   },
   "4501abfe2488beee1e6d245d176c2b2bfd5b9b67": {
    "company": "AbbVie",
@@ -5965,6 +6052,14 @@
    "title": "Manager Regulatory Affairs, Global Regulatory Strategy US & Canada - Hybrid",
    "url": "https://careers.abbvie.com/en/job/manager-regulatory-affairs-global-regulatory-strategy-us-and-canada-hybrid-in-north-chicago-il-jid-34739"
   },
+  "4c5bcf5b30d07ba26f149f25d0145071d0521e4b": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Process Chemistry Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Process-Chemistry-Intern_R7575"
+  },
   "4ca46b602731cd31fd94e1773695e4a3b7742d08": {
    "company": "Bristol Myers Squibb",
    "first_seen": "2026-10-09T00:20:01.470101+00:00",
@@ -6421,6 +6516,14 @@
    "title": "Pfizer CentreOne Commercial Development & Marketing Associate",
    "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Pfizer-CentreOne-Commercial-Development---Marketing-Associate_4966454-1"
   },
+  "51758917f7af59af4afe76aadfa90043a428abc0": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Program & Portfolio Management Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Program---Portfolio-Management-Intern_R7547"
+  },
   "51975654d3924899bccc44004f87bb86ee3effd3": {
    "company": "Sanofi",
    "first_seen": "2026-11-10T17:00:08.004235+00:00",
@@ -6428,6 +6531,14 @@
    "match": "early-stage",
    "title": "Marketing Coordinator - VIE Contract",
    "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Morristown-NJ/Marketing-Coordinator---VIE-Contract_R2877197"
+  },
+  "519b7b58b0b0bd360183fd4106c4abbf7016576c": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Bioinformatics Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Bioinformatics-Intern_R7598"
   },
   "51a7561a374f9edf99c62275484fa7b973851f30": {
    "company": "AbbVie",
@@ -6579,6 +6690,14 @@
    "match": "early-stage",
    "title": "Finance Manager",
    "url": "https://www.lonza.com/jobs/R76188"
+  },
+  "54047b4cb202e8228f17a1bc49d60d1bb6238ca4": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "R&D IT Analyst & Applied AI Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599"
   },
   "540a56d28cc27b54ccf70d86526a8f686f5247ab": {
    "company": "Gilead Sciences",
@@ -7628,6 +7747,14 @@
    "match": "program",
    "title": "Clinical Affairs & Strategy Intern",
    "url": "https://www.careers.jnj.com/en/jobs/r-098803/clinical-affairs-strategy-intern/"
+  },
+  "63364b487382371a9010855641006fc5935b67ca": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Molecular Pharmacology Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Molecular-Pharmacology-Intern_R7562"
   },
   "634766a5bfa1c7f8ec24bd07ae2955ed92b93c0c": {
    "company": "Moderna",
@@ -8833,6 +8960,14 @@
    "title": "Field Reimbursement Manager - Parkinson\u00e2\u0080\u0099s",
    "url": "https://careers.abbvie.com/en/job/field-reimbursement-manager-parkinson-s-in-denver-co-jid-34295"
   },
+  "730534ab316a527e76b550c50cc8ec618c7167b7": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Facilities Engineering Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Facilities-Engineering-Intern_R7592"
+  },
   "7327ec5820d361abd750c1f19c649ff7514e5063": {
    "company": "Vertex Pharmaceuticals",
    "first_seen": "2026-10-08T05:57:20.218284+00:00",
@@ -9481,6 +9616,13 @@
    "title": "Immunology Medical Affairs Clinical Project Scientist Internship",
    "url": "https://www.careers.jnj.com/en/jobs/r-102793/immunology-medical-affairs-clinical-project-scientist-internship/"
   },
+  "7a246beac10ccdae8e231ffbda0c942de88cdfa4": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "skipped": "undergrad-only",
+   "title": "Analytical Development Intern"
+  },
   "7a6be84129d811724984d3e82ffe6e3ac9434fa2": {
    "company": "Moderna",
    "first_seen": "2026-10-05T15:58:40.893338+00:00",
@@ -9684,6 +9826,14 @@
    "title": "Global Transportation Summer Intern 2027",
    "url": "https://www.careers.jnj.com/en/jobs/r-104452/global-transportation-summer-intern-2027/"
   },
+  "7e8c75777ff135f618b9e9fa7718fa59cd4ae62b": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego One Paseo",
+   "match": "program",
+   "title": "INGREZZA NeuroPsych Marketing Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego-One-Paseo/INGREZZA-NeuroPsych-Marketing-Intern_R7585"
+  },
   "7e9171b0267f46621056fd7479a27608192c0f53": {
    "company": "Sanofi",
    "first_seen": "2026-10-29T23:34:48.275362+00:00",
@@ -9810,6 +9960,14 @@
    "match": "early-stage",
    "title": "Patient Access Manager (DFW, TX/NM)",
    "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/USA---Texas---Dallas/Patient-Access-Manager--DFW--TX-NM--_448679"
+  },
+  "80737c2f922d0c02bc452c884333b26f2fd70ab6": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Clinical Operations Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Clinical-Operations-Intern_R7564"
   },
   "80a1d0afeb0e017ebb5c34715fc968b4c299c5aa": {
    "company": "Moderna",
@@ -10199,6 +10357,14 @@
    "title": "Military Leadership Development Program",
    "url": "https://www.careers.jnj.com/en/jobs/r-097418/military-leadership-development-program/"
   },
+  "8692adea188caa34d18b905052aab13cc19be08f": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Small Molecule Drug Metabolism Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Small-Molecule-Drug-Metabolism-Intern_R7557"
+  },
   "86cbf0c2c75a59aafcdbafba10dd9d47f49ecb73": {
    "company": "Johnson & Johnson",
    "first_seen": "2026-10-23T21:25:59.661500+00:00",
@@ -10356,6 +10522,14 @@
    "match": "early-stage",
    "title": "Manager, SAP Finance Technology & Solutions",
    "url": "https://www.careers.jnj.com/en/jobs/r-094570/manager-sap-finance-technology-solutions/"
+  },
+  "88b2ce4a2dbd08ce1c327d8681f9377f9080799b": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Lead Generation Biology Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Lead-Generation-Biology-Intern_R7563"
   },
   "88c840256d3fe02434cf9c5008b0d9c483385f4c": {
    "company": "Sanofi",
@@ -10591,6 +10765,13 @@
    "location": "US - Massachusetts - Cambridge",
    "title": "Associate Fuel Rotational Program - Cambridge, MA",
    "url": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---Massachusetts---Cambridge/Associate-Fuel-Rotational-Program---Cambridge--MA_R-250281"
+  },
+  "8bf84460a5d0a393a02652d3a03022102f0b191c": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "skipped": "undergrad-only",
+   "title": "siRNA Therapeutics Intern"
   },
   "8bff444126b97a21f0e10c7472acf4572cb129de": {
    "company": "Roche",
@@ -12560,6 +12741,14 @@
    "title": "Quality Control Laboratory Intern",
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Plainville-Massachusetts-USA/Quality-Control-Laboratory-Intern_R-01366593/apply"
   },
+  "a5aea6db99cf032f85d4bb8e2096dd40bf25d67f": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego One Paseo",
+   "match": "program",
+   "title": "Marketing Operations, Congresses Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego-One-Paseo/Marketing-Operations--Congresses-Intern_R7589"
+  },
   "a5e9bd9ee370c11db320eaeffa3dee9bd68a9229": {
    "company": "Johnson & Johnson",
    "first_seen": "2026-10-12T22:07:29.837774+00:00",
@@ -13012,6 +13201,14 @@
    "match": "early-stage",
    "title": "Manager, Strategic Accounts - Shockwave - San Francisco, Portland or Seattle",
    "url": "https://www.careers.jnj.com/en/jobs/r-098668/manager-strategic-accounts-shockwave-san-francisco-portland-or-seattle/"
+  },
+  "ab5e2d9fb4e55373e2eff0cde38b2255b9daf96c": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Regulatory Affairs Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Regulatory-Affairs-Intern_R7611"
   },
   "ab756ee8f55c86d9f6adcc51165f49b5a357159c": {
    "company": "Lonza",
@@ -13683,6 +13880,14 @@
    "title": "2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications",
    "url": "https://careers.abbvie.com/en/job/2027-biologics-analytical-r-and-d-intern-data-science-ai-ml-applications-in-north-chicago-il-jid-36547"
   },
+  "b2d195c61c18b86e4690340255da7be42695101c": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "IT Tech Enablement & Adoption Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/IT-Tech-Enablement---Adoption-Intern_R7548"
+  },
   "b330b1d219c9a96d3c12da89be1c7f7c0158303f": {
    "company": "Labcorp",
    "first_seen": "2026-07-28T17:45:13.192092+00:00",
@@ -13794,6 +13999,14 @@
    "match": "early-stage",
    "title": "FI/CO Technical Product Manager",
    "url": "https://www.careers.jnj.com/en/jobs/r-094570/fico-technical-product-manager/"
+  },
+  "b4365f36cc7e0d37d6dc04a41f7d4af3ea80fab9": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Technical Operations Analytical Development (Biologics) Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Technical-Operations-Analytical-Development--Biologics--Intern_R7579"
   },
   "b44c850c0507630a40948e7fd84dcb4053b3783e": {
    "company": "Sanofi",
@@ -13984,6 +14197,14 @@
    "match": "program",
    "title": "2027 Future Talent Program \u2013 Pharmaceutical Analysis and Digital Technology (PADT) and Large Molecule Analytical (LMA) - Intern",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Pharmaceutical-Analysis-and-Digital-Technology--PADT--and-Large-Molecule-Analytical--LMA----Intern_R418632/apply"
+  },
+  "b6758c7ce67c78af3a482c1915fe79fb4f18c22e": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Immunology Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Immunology-Intern_R7551"
   },
   "b67ff1b4ec95c477e9708f0923da760da70adc68": {
    "company": "Vertex Pharmaceuticals",
@@ -14805,6 +15026,14 @@
    "title": "Manager, R&D Strategic Partnerships",
    "url": "https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/US---California---San-Diego/Manager--R-D-Strategic-Partnerships_43597-JOB-1"
   },
+  "c04c4c0d699749ecea71d6f0f06a15b6d252469b": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego One Paseo",
+   "match": "program",
+   "title": "Commercial Program Management Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego-One-Paseo/Commercial-Program-Management-Intern_R7590"
+  },
   "c066d87994055687a2d929ffde3caa0cc1d4f96d": {
    "company": "Thermo Fisher Scientific",
    "first_seen": "2026-09-25T00:32:12.906647+00:00",
@@ -15147,6 +15376,14 @@
    "title": "Commercial Data Science & AI Co-op",
    "url": "https://www.careers.jnj.com/en/jobs/r-099258/commercial-data-science-ai-co-op/"
   },
+  "c5484b126b7be32844d6f88d954a5b6fd43bd71d": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Manufacturing Science and Technology (MSAT) Platform Enablement Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Manufacturing-Science-and-Technology--MSAT--Platform-Enablement-Intern_R7580"
+  },
   "c557c646855b07dccf6ebf055d50f0026ac1eb3a": {
    "company": "Regeneron",
    "first_seen": "2026-10-05T21:28:12.148196+00:00",
@@ -15428,6 +15665,14 @@
    "match": "early-stage",
    "title": "QA Specialist II - Operations",
    "url": "https://www.lonza.com/jobs/R78035"
+  },
+  "ca3b142dbfc7a7e8d5c289bcd262d278bc5e0867": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Medicinal Chemistry Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Medicinal-Chemistry-Intern_R7561"
   },
   "ca565cd5f3c48ca92925b52ae5c4a58c53c3197b": {
    "company": "Medpace",
@@ -16442,6 +16687,14 @@
    "title": "2027 Summer Internship Program: Manufacturing Science Intern",
    "url": "https://jobs.takeda.com/job/round-lake-beach/2027-summer-internship-program-manufacturing-science-intern/1113/104950783776"
   },
+  "d71df1ed394c4e4b2c392742b34c9be1b41c45e5": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Drug Safety and Pharmacovigilance Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Drug-Safety-and-Pharmacovigilance-Intern_R7570"
+  },
   "d755c86011e9aa0b0d10fb1ac1039bab64be7fa2": {
    "company": "Johnson & Johnson",
    "first_seen": "2026-07-15T17:39:33.266918+00:00",
@@ -16581,6 +16834,14 @@
    "match": "program",
    "title": "Intern - Development - Epidemiology & Real-World Evidence Virology",
    "url": "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---California---Foster-City/Intern---Development---Epidemiology---Real-World-Evidence-Virology_R0054648"
+  },
+  "d8ff96e97524d9fd4ec9cc8e972ff1425ba7a0ef": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Cell Line Development and Bioprocessing Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Cell-Line-Development-and-Bioprocessing-Intern_R7558"
   },
   "d903d43edef289a840bad1107a99ec4587a1eb70": {
    "company": "Johnson & Johnson",
@@ -17166,6 +17427,22 @@
    "match": "program",
    "title": "Python Developer Internship - Summer 2027",
    "url": "https://careers.medpace.com/jobs/13059?lang=en-us"
+  },
+  "e1a27ece73fb9000160361b065d200630095e661": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego One Paseo",
+   "match": "program",
+   "title": "Omnichannel Analytics Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582"
+  },
+  "e1c414c8d12a76e9240e37e2d8de7c0fe325b082": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Corporate Communications Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Corporate-Communications-Intern_R7600"
   },
   "e200747a436bd5ec0b3a2fcaf00e2ee55326db6f": {
    "company": "Eli Lilly",
@@ -17847,6 +18124,14 @@
    "title": "Associate Director - Clinical Development Program Lead, Clinical Delivery - EMP",
    "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Associate-Director---Clinical-Development-Program-Lead--Clinical-Delivery---EMP_R-111315/apply"
   },
+  "ea1216cdc20d13ca85e3f06dd97b4c472f9594ff": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Investigative Toxicology Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Investigative-Toxicology-Intern_R7559"
+  },
   "ea3e07786ec00eccb70633b384c7cdce13e4cad4": {
    "company": "Amgen",
    "first_seen": "2026-11-02T19:27:30.498091+00:00",
@@ -18035,6 +18320,14 @@
    "match": "early-stage",
    "title": "Crowdsourcing Strategic Planning & Operations Manager",
    "url": "https://www.careers.jnj.com/en/jobs/r-109249/crowdsourcing-strategic-planning-operations-manager/"
+  },
+  "ed84c033a1fc1bf4353e51c9bad04f8af4c4c52c": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego One Paseo",
+   "match": "program",
+   "title": "Commercial Learning & Development Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego-One-Paseo/Commercial-Learning---Development-Intern_R7586"
   },
   "ed8d06c15e37bdfdbd3f63db763ec9ee905e11ff": {
    "company": "Thermo Fisher Scientific",
@@ -18355,6 +18648,14 @@
    "title": "2027 Future Talent Program \u2013 Global Watch Desk - Intern",
    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Global-Watch-Desk---Intern_R413889/apply"
   },
+  "f15fd8d23778b4043457b478336f27ad7e31c617": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego One Paseo",
+   "match": "program",
+   "title": "LTC Marketing Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego-One-Paseo/LTC-Marketing-Intern_R7588"
+  },
   "f1714144de8d674f7c91d82de718e19aa9f49883": {
    "company": "Johnson & Johnson",
    "first_seen": "2026-07-28T23:38:04.477688+00:00",
@@ -18582,6 +18883,14 @@
    "title": "Senior Product Manager, Predictive Analytics",
    "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Senior-Product-Manager--Predictive-Analytics_R48512"
   },
+  "f464a9bc5667ad4f11e1ddff3d4691396eb519a4": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Medical Writing AI Innovation Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Medical-Writing-AI-Innovation-Intern_R7609"
+  },
   "f46bd1bd353766f5aa883deae89dbd4ccfc27d85": {
    "company": "Gilead Sciences",
    "first_seen": "2026-10-09T19:31:26.167120+00:00",
@@ -18740,6 +19049,14 @@
    "match": "program",
    "title": "Toxicology Techno Trainee- Extractions",
    "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Houston-TX/Toxicology-Techno-Trainee--Extractions_2621329-1/apply"
+  },
+  "f72d9a0a1af0aa91760849c9cb116a79168d9d21": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Antibody Engineer Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Antibody-Engineer-Intern_R7552"
   },
   "f73bddb16b1e560a17b6bab784fd8c56f182b4e4": {
    "company": "Roche",
@@ -18900,6 +19217,14 @@
    "title": "Analyst, Commercial Categories",
    "url": "https://www.careers.jnj.com/en/jobs/r-091202/analyst-commercial-categories/"
   },
+  "f963c931a6ae0a6de83d632fdebec4d5b95a6de0": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US CA San Diego",
+   "match": "program",
+   "title": "Program Management Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-CA-San-Diego/Program-Management-Intern_R7605"
+  },
   "f96ec0adc3d9549840903b6ec2037e4879475ea5": {
    "company": "Sanofi",
    "first_seen": "2026-10-10T13:37:43.055609+00:00",
@@ -19051,6 +19376,14 @@
    "match": "early-stage",
    "title": "Field Reimbursement Manager (Dermatology) - Charlotte, NC",
    "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Remote---North-Carolina/Field-Reimbursement-Manager--Dermatology----Charlotte--NC_R50474"
+  },
+  "fb1708402d6b048ae73b3305e5cb81ac8b95ed1e": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-31T07:55:32.010018+00:00",
+   "location": "US NJ Home Office",
+   "match": "early-stage",
+   "title": "NeuroPsych Regional Patient Access Manager, Long Island",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/NeurocrineCareers/job/US-NJ-Home-Office/NeuroPsych-Regional-Patient-Access-Manager--Long-Island_R7486"
   },
   "fb2f04d6d2c4df04538f1dba252280785a35bb69": {
    "company": "Roche",
